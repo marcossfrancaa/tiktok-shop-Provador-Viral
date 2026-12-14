@@ -37,7 +37,8 @@ Marque cada item. Um "não" = refazer. Nunca entregar "quase igual".
 - [ ] Flash forte estourando no começo (formato selfie)
 - [ ] Comprimento e cor real da peça visíveis
 - [ ] AIDA nos tempos certos
-- [ ] CTA apontando para baixo e para a esquerda, mão visível na altura do quadril
+- [ ] CTA com a mão livre (não a do celular), apontando para baixo, rumo ao canto de baixo à esquerda da tela, onde fica o link do carrinho. Conferido no vídeo final, como aparece no celular. Apontou pra outro lado = reprovado
+- [ ] Mão e dedo do CTA inteiros dentro da tela, na altura do quadril, parados no último segundo
 - [ ] Nenhuma mão na barriga
 - [ ] Cabelo sem borrão
 - [ ] Sem texto ou legenda queimados no vídeo

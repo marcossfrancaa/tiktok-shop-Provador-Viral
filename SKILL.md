@@ -139,10 +139,21 @@ Estrutura AIDA em qualquer formato:
 - **A, Atenção (0 a 1,5 s):** ela já entra mostrando a peça. Nada de introdução.
 - **I, Interesse (1,5 a 4 s):** 2 ou 3 movimentos naturais (caimento, detalhe, virar de lado).
 - **D, Desejo (4 a 6,5 s):** o benefício da peça no corpo e a prova visual (costas, tecido, cores).
-- **A, Ação (6,5 a 8 s ou mais):** ela aponta na diagonal **para baixo e para a esquerda**, onde aparece o card do produto, com a mão visível na altura do quadril.
+- **A, Ação (6,5 a 8 s ou mais):** ela aponta para o link do carrinho, do jeito exato descrito em "Gesto do CTA" logo abaixo.
 - **Responda a dúvida antes da pergunta:** o que mais aparece nos comentários de roupa é comprimento e cor real. Mostre o comprimento no corpo inteiro e a cor sem filtro.
 - **Proibido:** mão na barriga (mão no quadril ou deslizando pela lateral da peça pode); cabelo borrado; texto queimado no vídeo.
 - Formato, gancho e CTA **nunca repetem** os do vídeo anterior.
+
+### Gesto do CTA (regra fixa, todo formato)
+
+No aplicativo, o link do carrinho aparece **no canto de baixo à esquerda da tela, logo acima da legenda**. O gesto tem que levar o olho até ali.
+
+- **Direção, vista no vídeo final:** o dedo indicador aponta **para baixo, rumo ao canto de baixo à esquerda da tela** (a esquerda de quem assiste). Confira sempre no vídeo pronto, como a pessoa vai ver no celular, nunca pelo lado do corpo da modelo.
+- **Espelho inverte:** numa selfie no espelho, a mão direita dela aparece do lado esquerdo da tela, e a esquerda aparece do lado direito. Por isso o prompt **nunca diz "her left hand" ou "to her left"**: descreve a mão e a direção pela posição na tela ("the bottom-left corner of the frame", "the hand on the left side of the frame").
+- **Qual mão:** sempre a **mão livre**, a que não segura o celular. O celular não sai da mão de sempre para ela apontar.
+- **Lado da mão livre na tela:** anote em `mao_do_celular` da config de que lado da tela a mão livre aparece. Se aparece do lado esquerdo da tela, ela só desce o braço e aponta. Se aparece do lado direito, ela traz a mão baixa pela frente da coxa, sem cobrir a parte da peça que está à venda, e aponta para o mesmo canto de baixo à esquerda.
+- **Altura e visibilidade:** mão na altura do quadril ou um pouco abaixo, braço relaxado e um pouco afastado do corpo, mão e dedo inteiros dentro da tela, sem cortar na borda e sem encostar no corpo. Segura o gesto parado no último segundo.
+- **Reprovado:** apontar para cima, para o lado, para a direita da tela, para o celular, para o espelho, para ela mesma ou para a peça; usar a mão do celular; mão cortada pela borda ou escondida. Refaça só o final do vídeo.
 
 Modelos de prompt por formato em `referencias/prompts.md`.
 

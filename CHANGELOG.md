@@ -2,6 +2,10 @@
 
 A versão é a data (ano.mês.dia.número).
 
+## 2026.12.14.7
+- **Gesto do CTA corrigido:** a modelo aponta com a mão livre, para baixo, rumo ao canto de baixo à esquerda da tela, onde o aplicativo mostra o link do carrinho. A direção é conferida no vídeo final, e o prompt descreve tudo pela posição na tela, porque o espelho inverte os lados.
+- Trecho fixo do CTA em inglês pra todo prompt de vídeo, regra pra quando a mão livre fica do lado direito da tela, e conferência no checklist (apontou pra outro lado = reprovado).
+
 ## 2026.12.14.6
 - **Sempre a versão mais nova:** `atualizar.py` roda no começo de toda sessão, compara o VERSAO com o do repositório, atualiza sozinho sem mexer em config.md, historico.md, .env e mídia, e manda parar e atualizar à mão quando não consegue.
 - Seção nova **Nunca cara de IA**: teste do "filmado com celular em casa", tabela com 12 sinais que entregam IA e como corrigir, e conferência própria no checklist.

@@ -26,7 +26,7 @@ Deixe em branco o que ainda não sabe: a skill pergunta quando precisar.
 - roupa_base:              (a roupa da foto de referência)
 - acessorios:              (brincos, pulseiras, anéis, colar, exatamente como na foto)
 - celular:                 (modelo, cor e capa)
-- mao_do_celular:          (qual mão dela segura o celular e de que lado da tela aparece)
+- mao_do_celular:          (qual mão dela segura o celular, de que lado da TELA aparece e de que lado da tela fica a mão livre, que é a que aponta pro carrinho)
 - cenario:                 (ex.: quarto com espelho, guarda-roupa e cama)
 - luz:                     (ex.: luz de casa quente e um pouco escura; espelho com LED quente)
 - mostra_rosto: sim | não  (não: usar o provador com o celular na frente do rosto ou o formato sem rosto)
