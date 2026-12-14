@@ -2,6 +2,15 @@
 
 A versão é a data (ano.mês.dia.número).
 
+## 2026.12.14.2
+- Novo nome: **Provador Viral** (`provador-viral`).
+- Consistência total da modelo: rosto, maquiagem, unhas, cabelo, corpo, celular na mão, cenário e luz iguais em todo vídeo.
+- Dois modos de entrega: pronto (vídeo final) ou prompt (prompt da imagem e do vídeo).
+- Seis formatos que vendem: selfie no espelho com flash, provador de corpo inteiro (POV), troca de cor, giro mostrando as costas, detalhe na mão e sem rosto. Prompts de vídeo por formato e trava do produto.
+- Pacote de conversão em 3 partes: 3 frases na tela com gatilhos, texto do link até 20 caracteres sem o nome da roupa, título com SEO e exatamente 5 hashtags.
+- Nova seção de políticas do TikTok Shop e recriação de vídeo que viralizou (estrutura, nunca o conteúdo).
+- Vídeo de 8 a 10 segundos, mostrando comprimento e cor real; vitrine organizada em playlists por categoria.
+
 ## 2026.12.14.1
 - Primeira versão aberta para várias pessoas: tudo que é de uma conta (modelo, @, foto de referência, live, limites, metas) foi para o `config.md`.
 - Método de edição da foto de referência, fidelidade à variação do anúncio, peça sem logo, AIDA em 8 segundos, pacote de venda, regras de texto, escolha de produto, cadência e conferência dupla como regras gerais.

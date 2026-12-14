@@ -2,10 +2,11 @@
 
 Produto fictício, só para mostrar o formato: kit com 3 regatas de malha canelada, cores preto, branco e bege, segundo o anúncio. Sem preço, porque o exemplo não tem anúncio real.
 
+Modo prompt: os dois primeiros blocos são os prompts. No modo pronto eles não vão, e o vídeo vai junto.
 Cada bloco é copiado sozinho. Nada de rótulo dentro do bloco.
 
 ```
-Edit the first image (the reference photo of the woman). Keep EVERYTHING identical: same face, same body shape and proportions, same skin with real pores, same hair, same jewelry, same phone held in the same hand, same pose in front of the same mirror, same room. Change ONLY her outfit: she now wears a fitted black ribbed knit tank top with thin straps and a scoop neckline, exactly as in the second image, plain fabric with no logo. On the bed behind her, the same tank top folded in white and beige. Complete the look with high-waisted plain dark jeans, fitted and simple. Mirror selfie with a strong phone flash bursting white on the side of her face near the phone. Warm, slightly dim yellowish bedroom light, soft shadows, natural home look. Hands, fingers, rings and nails perfectly formed.
+Edit the first image (the reference photo of the woman). Keep EVERYTHING identical: same face, same body shape and proportions, same skin with real pores, same hair, same makeup, same nail color, same jewelry, same phone held in the same hand, same pose in front of the same mirror, same room. Change ONLY her outfit: she now wears a fitted black ribbed knit tank top with thin straps and a scoop neckline, exactly as in the second image, plain fabric with no logo. On the bed behind her, the same tank top folded in white and beige. Complete the look with high-waisted plain dark jeans, fitted and simple. Mirror selfie with a strong phone flash bursting white on the side of her face near the phone. Warm, slightly dim yellowish bedroom light, soft shadows, natural home look. Hands, fingers, rings and nails perfectly formed.
 ```
 
 ```
@@ -17,19 +18,23 @@ cansei de regata que fica larga
 ```
 
 ```
-QUERO O KIT
+POV: achei a regata que não marca 🤍
 ```
 
 ```
-KIT REGATA OFERTA
+3 cores e o caimento é esse
 ```
 
 ```
-Kit 3 regatas canelada feminina básica preto branco bege #regatafeminina #kitregata #blusacanelada #modafeminina #lookbasico
+QUERO O MEU
+```
+
+```
+Kit 3 regatas canelada feminina básica preto branco bege #regatafeminina #kitregata #modafeminina #lookbasico #achadinhos
 ```
 
 ```
 Som comercial animado de batida leve, tendência da semana na biblioteca comercial
 ```
 
-Gancho: dor da regata larga. CTA: apontar pro card do produto + "QUERO O KIT". Gatilhos: AIDA, dor resolvida e prova visual (as 3 cores na cama).
+Formato: selfie no espelho com flash. Frases: dor resolvida, POV e prova visual (as 3 cores na cama). Link: QUERO O MEU (11 caracteres). CTA: apontar pro card do produto.

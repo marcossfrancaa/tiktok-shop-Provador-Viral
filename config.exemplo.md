@@ -12,15 +12,23 @@ Deixe em branco o que ainda não sabe: a skill pergunta quando precisar.
 - restrita_ate:            (data, se souber)
 - limite_videos:           (ex.: 5 por semana enquanto restrita)
 
+## Ferramenta
+- ferramenta:              (ex.: Flow, Veo, Kling, Grok, Runway, outra)
+- modo_entrega: pronto | prompt   (pronto: a ferramenta já entrega o vídeo; prompt: a skill entrega os prompts)
+
 ## Modelo
 - foto_referencia:         (caminho da foto oficial e única da modelo)
 - avatar_de_ia: sim | não  (se sim, ligar o rótulo de conteúdo de IA ao postar)
 - cabelo:                  (ex.: rabo de cavalo alto, castanho escuro)
+- maquiagem:               (ex.: pele natural, delineado fino, batom nude)
+- unhas:                   (cor e formato)
 - roupa_base:              (a roupa da foto de referência)
 - acessorios:              (brincos, pulseiras, anéis, colar, exatamente como na foto)
 - celular:                 (modelo, cor e capa)
 - mao_do_celular:          (qual mão dela segura o celular e de que lado da tela aparece)
 - cenario:                 (ex.: quarto com espelho, guarda-roupa e cama)
+- luz:                     (ex.: luz de casa quente e um pouco escura; espelho com LED quente)
+- mostra_rosto: sim | não  (não: usar o provador com o celular na frente do rosto ou o formato sem rosto)
 - frame_aprovado:          (caminho de um quadro já aprovado, para comparar luz e cor)
 
 ## Nicho e produtos
