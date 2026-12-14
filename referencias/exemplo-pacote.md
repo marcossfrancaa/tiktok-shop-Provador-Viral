@@ -1,0 +1,35 @@
+# Exemplo de pacote de venda
+
+Produto fictício, só para mostrar o formato: kit com 3 regatas de malha canelada, cores preto, branco e bege, segundo o anúncio. Sem preço, porque o exemplo não tem anúncio real.
+
+Cada bloco é copiado sozinho. Nada de rótulo dentro do bloco.
+
+```
+Edit the first image (the reference photo of the woman). Keep EVERYTHING identical: same face, same body shape and proportions, same skin with real pores, same hair, same jewelry, same phone held in the same hand, same pose in front of the same mirror, same room. Change ONLY her outfit: she now wears a fitted black ribbed knit tank top with thin straps and a scoop neckline, exactly as in the second image, plain fabric with no logo. On the bed behind her, the same tank top folded in white and beige. Complete the look with high-waisted plain dark jeans, fitted and simple. Mirror selfie with a strong phone flash bursting white on the side of her face near the phone. Warm, slightly dim yellowish bedroom light, soft shadows, natural home look. Hands, fingers, rings and nails perfectly formed.
+```
+
+```
+Animate this exact photo. Same woman, same body, same face, same outfit, same jewelry and hair from the first to the last frame. Real-time speed, no slow motion, no sound. 0 to 1.5 seconds: she is already showing the tank top in the mirror, the phone flash bursts strong and white over the side of her face. 1.5 to 4 seconds: she turns slightly to the side and runs her free hand down the side seam of the tank top. 4 to 6.5 seconds: she shows how the ribbed fabric hugs her waist, small confident smile, then glances at the folded colors on the bed. 6.5 to 8 seconds: she points diagonally down to the left with her free hand at hip height, hand fully visible. Her hand never touches her belly. Hair stays still. Phone stays in the same hand the whole time. Warm, slightly dim home bedroom light.
+```
+
+```
+cansei de regata que fica larga
+```
+
+```
+QUERO O KIT
+```
+
+```
+KIT REGATA OFERTA
+```
+
+```
+Kit 3 regatas canelada feminina básica preto branco bege #regatafeminina #kitregata #blusacanelada #modafeminina #lookbasico
+```
+
+```
+Som comercial animado de batida leve, tendência da semana na biblioteca comercial
+```
+
+Gancho: dor da regata larga. CTA: apontar pro card do produto + "QUERO O KIT". Gatilhos: AIDA, dor resolvida e prova visual (as 3 cores na cama).

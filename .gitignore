@@ -1,0 +1,10 @@
+config.md
+historico.md
+*.mp4
+*.mov
+*.png
+*.jpg
+*.jpeg
+*.webp
+.env
+__pycache__/

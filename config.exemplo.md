@@ -1,0 +1,32 @@
+# Configuração da conta
+
+Copie este arquivo para `config.md` e preencha. O `config.md` é seu e nunca sobe para o GitHub.
+Deixe em branco o que ainda não sabe: a skill pergunta quando precisar.
+
+## Conta
+- nome_da_modelo:
+- arroba_da_conta:
+- tipo: afiliada | seller
+- faz_live: sim | não
+- conta_restrita: sim | não
+- restrita_ate:            (data, se souber)
+- limite_videos:           (ex.: 5 por semana enquanto restrita)
+
+## Modelo
+- foto_referencia:         (caminho da foto oficial e única da modelo)
+- avatar_de_ia: sim | não  (se sim, ligar o rótulo de conteúdo de IA ao postar)
+- cabelo:                  (ex.: rabo de cavalo alto, castanho escuro)
+- roupa_base:              (a roupa da foto de referência)
+- acessorios:              (brincos, pulseiras, anéis, colar, exatamente como na foto)
+- celular:                 (modelo, cor e capa)
+- mao_do_celular:          (qual mão dela segura o celular e de que lado da tela aparece)
+- cenario:                 (ex.: quarto com espelho, guarda-roupa e cama)
+- frame_aprovado:          (caminho de um quadro já aprovado, para comparar luz e cor)
+
+## Nicho e produtos
+- nicho:                   (ex.: moda feminina, kits básicos)
+- faixa_de_preco_alvo:     (ex.: produtos baratos de impulso)
+
+## Metas (opcional, só para planejar)
+- meta_atual:
+- proximas_metas:
