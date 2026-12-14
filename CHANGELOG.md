@@ -2,6 +2,13 @@
 
 A versão é a data (ano.mês.dia.número).
 
+## 2026.12.14.6
+- **Sempre a versão mais nova:** `atualizar.py` roda no começo de toda sessão, compara o VERSAO com o do repositório, atualiza sozinho sem mexer em config.md, historico.md, .env e mídia, e manda parar e atualizar à mão quando não consegue.
+- Seção nova **Nunca cara de IA**: teste do "filmado com celular em casa", tabela com 12 sinais que entregam IA e como corrigir, e conferência própria no checklist.
+- **Bloco de naturalidade** em inglês pra colar no fim de todo prompt de imagem e de vídeo.
+- Metadados: no modo pronto, sempre limpos antes de entregar; no modo prompt, a entrega sempre termina com o comando de limpeza.
+- Rótulo de conteúdo de IA ligado ao postar continua obrigatório quando a modelo é avatar realista.
+
 ## 2026.12.14.5
 - Pesquisa de virais em **toda sessão**: produtos e formatos em alta antes de qualquer vídeo, mesmo quando a pessoa já traz o produto.
 - POV mais fundo: 7 tipos de POV que vendem e como filmar com a modelo.

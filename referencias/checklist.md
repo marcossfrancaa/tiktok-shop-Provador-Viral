@@ -12,6 +12,19 @@ Marque cada item. Um "não" = refazer. Nunca entregar "quase igual".
 - [ ] Cenário igual ao da referência
 - [ ] Luz de casa, quente e um pouco escura, igual ao quadro aprovado
 
+## Nunca cara de IA (seção 3a)
+- [ ] Parece filmado com celular, em casa (quem rola o feed não desconfia)
+- [ ] Pele com poros e textura, sem filtro, sem glow, sem plástico
+- [ ] Piscadas e microexpressões naturais, olhar que se mexe
+- [ ] Mãos com 5 dedos em todos os quadros, acessórios e unhas que não somem
+- [ ] Cabelo com fios soltos, sem derreter nem se mexer sozinho
+- [ ] Roupa com dobras e peso, mexendo junto com o corpo
+- [ ] Uma fonte de luz da casa, sombras coerentes
+- [ ] Cara de câmera de celular: leve granulação, fundo nítido, sem desfoque artificial
+- [ ] Reflexo do espelho batendo com a pose e o celular
+- [ ] Movimento humano, sem loop, sem robô, sem câmera lenta
+- [ ] Nada escrito ou deformado no fundo
+
 ## Produto
 - [ ] Peça igual à foto da variação exata do anúncio (cor, corte, detalhes, quantidade)
 - [ ] Peça com a mesma forma, cor e tecido em todos os quadros
@@ -28,7 +41,8 @@ Marque cada item. Um "não" = refazer. Nunca entregar "quase igual".
 - [ ] Nenhuma mão na barriga
 - [ ] Cabelo sem borrão
 - [ ] Sem texto ou legenda queimados no vídeo
-- [ ] Metadados limpos (`ferramentas/limpa_video.py`)
+- [ ] Metadados limpos antes de entregar (`ferramentas/limpa_video.py`), sempre
+- [ ] Modo prompt: orientação de limpar os metadados no fim da entrega
 
 ## Texto
 - [ ] Cada item num bloco de código só, sem rótulo
@@ -46,5 +60,5 @@ Marque cada item. Um "não" = refazer. Nunca entregar "quase igual".
 ## Políticas
 - [ ] Nada de "menor preço", cupom falso, escassez inventada ou alegação sem prova
 - [ ] Nada mandando para fora (site, WhatsApp, grupo, link na bio)
-- [ ] Rótulo de IA ligado quando a modelo é avatar com aparência real
+- [ ] Rótulo de IA ligado ao postar quando a modelo é avatar com aparência real (limpar metadados não muda isso)
 - [ ] Dentro do limite de vídeos com produto da conta

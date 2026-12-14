@@ -4,7 +4,7 @@ Skill pro Claude criar vídeos de venda de roupa e acessório para o **TikTok Sh
 
 Você manda a foto ou o link do produto. A skill descreve a peça com as palavras do anúncio, troca só a roupa na foto da sua modelo (rosto, maquiagem, cabelo, corpo, celular na mão e cenário sempre iguais), escolhe um dos formatos que mais vendem e entrega:
 
-- **Modo pronto:** o vídeo final, conferido e sem metadados.
+- **Modo pronto:** o vídeo final, conferido e sempre com os metadados limpos antes de entregar.
 - **Modo prompt:** o prompt da imagem e o prompt do vídeo, em inglês, pra você gerar no Flow ou em outra ferramenta.
 
 E o pacote de conversão em 3 partes:
@@ -36,6 +36,7 @@ Selfie no espelho com flash, provador de corpo inteiro (POV), troca de cor, giro
 | `referencias/calendario.md` | Datas comerciais e o que vende em cada uma |
 | `referencias/checklist.md` | Conferência antes de entregar |
 | `referencias/produtos.md` | Pesquisa dos 10 produtos virais do dia e como escolher |
+| `atualizar.py` | Confere se tem versão nova no GitHub e atualiza sem mexer no seu config |
 | `ferramentas/limpa_video.py` | Tira os metadados do vídeo sem perder qualidade |
 
 ## Instalar
@@ -44,8 +45,10 @@ Selfie no espelho com flash, provador de corpo inteiro (POV), troca de cor, giro
 3. Copie `config.exemplo.md` para `config.md` e preencha. Seu `config.md` nunca sobe pro GitHub.
 4. Para limpar metadados, precisa de Python 3.10+ e ffmpeg.
 5. Peça: "faz um vídeo de venda desse produto" e mande a foto do anúncio.
+6. Toda sessão a skill roda `atualizar.py` e só segue com a versão mais nova do repositório. Se instalou pelo zip no Claude.ai e ela avisar de versão nova, envie o zip novo.
 
 ## Regras que não mudam
+- Vídeo nunca com cara de IA: tem que parecer filmado com celular, em casa (pele real, luz de casa, movimento humano). No modo prompt, a entrega sempre termina com o comando pra limpar os metadados antes de postar.
 - A modelo é sempre a mesma da sua foto de referência. Nunca uma mulher nova "parecida".
 - A peça é sempre a da variação exata do anúncio, lisa, sem logo.
 - Nada de preço, desconto, cupom, estoque, vendas ou avaliações inventados.

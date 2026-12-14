@@ -37,4 +37,10 @@ Kit 3 regatas canelada feminina básica preto branco bege #regatafeminina #kitre
 Som comercial animado de batida leve, tendência da semana na biblioteca comercial
 ```
 
+Antes de postar, limpe os metadados do vídeo gerado:
+
+```
+python ferramentas/limpa_video.py video.mp4
+```
+
 Formato: selfie no espelho com flash. Frases: dor resolvida, POV e prova visual (as 3 cores na cama). Link: QUERO O MEU (11 caracteres). CTA: apontar pro card do produto.

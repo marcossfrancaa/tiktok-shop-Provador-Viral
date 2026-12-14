@@ -1,6 +1,6 @@
 ---
 name: provador-viral
-description: Produz vídeos de venda de roupa e acessório para o TikTok Shop Brasil com uma modelo fixa (avatar de IA ou foto própria) nos formatos que mais vendem (selfie no espelho com flash, provador de corpo inteiro com POV, giro mostrando as costas, detalhe na mão), com consistência total da modelo, e entrega o pacote de conversão em 3 partes (frase na tela, texto do link do carrinho até 20 caracteres, título com SEO e 5 hashtags), além dos prompts de imagem e vídeo ou do vídeo pronto, conforme a ferramenta da pessoa. Segue as políticas do TikTok Shop. Toda sessão começa pesquisando os produtos e formatos virais do momento. Use sempre que a pessoa mandar foto ou link de produto para vender, pedir prompt, frase, CTA, título, hashtags, conferir imagem ou vídeo gerado, recriar um vídeo que viralizou, pedir produtos virais do dia, escolher produto ou planejar posts do TikTok Shop. Recomenda 10 produtos virais do dia, pesquisados, sempre que a pessoa chega sem produto.
+description: Produz vídeos de venda de roupa e acessório para o TikTok Shop Brasil com uma modelo fixa (avatar de IA ou foto própria) nos formatos que mais vendem (selfie no espelho com flash, provador de corpo inteiro com POV, giro mostrando as costas, detalhe na mão), com consistência total da modelo, e entrega o pacote de conversão em 3 partes (frase na tela, texto do link do carrinho até 20 caracteres, título com SEO e 5 hashtags), além dos prompts de imagem e vídeo ou do vídeo pronto, conforme a ferramenta da pessoa. Segue as políticas do TikTok Shop. Toda sessão começa conferindo se a skill é a versão mais nova do repositório (atualiza antes de seguir) e pesquisando os produtos e formatos virais do momento. Use sempre que a pessoa mandar foto ou link de produto para vender, pedir prompt, frase, CTA, título, hashtags, conferir imagem ou vídeo gerado, recriar um vídeo que viralizou, pedir produtos virais do dia, escolher produto ou planejar posts do TikTok Shop. Recomenda 10 produtos virais do dia, pesquisados, sempre que a pessoa chega sem produto.
 ---
 
 # Provador Viral: vídeos que vendem no TikTok Shop
@@ -9,7 +9,20 @@ Skill para qualquer pessoa que vende no TikTok Shop Brasil (afiliada ou seller) 
 
 **Objetivo único: vender.** Cada vídeo parece uma amiga mostrando no provador de casa a peça que acabou de chegar: curto, bonito, fiel ao produto e com uma frase na tela que dá vontade de clicar no carrinho.
 
-## 0. Antes de tudo: a configuração
+## 0. Antes de tudo: versão nova e configuração
+
+**Primeiro passo de toda sessão, antes de qualquer vídeo, prompt ou pesquisa:** confira se a skill é a mais nova do repositório público.
+
+```
+python atualizar.py
+```
+
+- Ele compara o `VERSAO` daqui com o do GitHub. Se tiver versão nova, mostra o que mudou e já atualiza (git pull ou zip por cima), sem mexer no `config.md`, no `historico.md`, no `.env` nem nos vídeos e fotos da pessoa.
+- Atualizou: **leia este `SKILL.md` de novo** antes de continuar, porque as regras podem ter mudado.
+- Não conseguiu atualizar ou não conseguiu olhar o GitHub: **pare**, diga à pessoa qual versão está aqui e oriente a baixar a nova no repositório (Code > Download ZIP), trocar a pasta da skill guardando o `config.md` e o `historico.md` e rodar de novo. Nunca faça vídeo com versão desatualizada.
+- Sem como rodar Python: abra o `VERSAO` do repositório no navegador e compare com o daqui antes de seguir.
+
+Depois, a configuração:
 
 1. Leia `config.md` na pasta da skill. Se não existir, copie `config.exemplo.md` para `config.md` e pergunte à pessoa, um campo por vez, só o que faltar (foto de referência da modelo, ferramenta que usa para gerar, faz live ou não, limites da conta).
 2. Sem foto de referência da modelo, **pare e peça a foto**. Nunca invente uma modelo.
@@ -20,8 +33,10 @@ Skill para qualquer pessoa que vende no TikTok Shop Brasil (afiliada ou seller) 
 
 Pergunte uma vez qual ferramenta a pessoa usa e guarde em `ferramenta` e `modo_entrega` na config.
 
-- **Modo pronto:** a ferramenta da pessoa gera o vídeo direto (ou ela pede que você gere). Entregue tudo pronto: o vídeo final já conferido e com metadados limpos, e o pacote de conversão da seção 7. A pessoa só sobe e cola.
-- **Modo prompt:** a pessoa gera numa ferramenta dela (Flow, Veo, Kling, Grok, Runway ou outra). Entregue o **prompt da imagem** (trocar a roupa na foto da modelo), o **prompt do vídeo** (animar a foto editada) e o pacote de conversão. Quando ela mandar o resultado, confira com a seção 12 antes de aprovar.
+- **Modo pronto:** a ferramenta da pessoa gera o vídeo direto (ou ela pede que você gere). Entregue tudo pronto: o vídeo final já conferido, **sempre com os metadados limpos antes da entrega** (`ferramentas/limpa_video.py`), e o pacote de conversão da seção 7. A pessoa só sobe e cola. Nunca entregue um arquivo sem limpar.
+- **Modo prompt:** a pessoa gera numa ferramenta dela (Flow, Veo, Kling, Grok, Runway ou outra). Entregue o **prompt da imagem** (trocar a roupa na foto da modelo), o **prompt do vídeo** (animar a foto editada), o pacote de conversão e, **sempre no fim, a orientação de limpar os metadados** do vídeo gerado antes de postar (seção 7). Quando ela mandar o resultado, limpe os metadados e devolva o arquivo limpo, depois confira com a seção 12 antes de aprovar.
+
+Nos dois modos o vídeo **nunca pode ter cara de IA** (seção 3a): tem que parecer filmado com celular, em casa.
 
 Nos dois modos o método da seção 4 é o mesmo: a roupa sempre entra pela edição da foto da modelo, nunca por uma mulher nova gerada do zero.
 
@@ -45,8 +60,28 @@ Se a pessoa passou uma modelo, **tudo dela fica igual em todos os vídeos e em t
 - **Cenário:** o da referência (ex.: quarto com espelho, guarda-roupa e cama). Mesmos móveis e objetos no mesmo lugar. Mudar só se a pessoa pedir, e aí o novo cenário vira o fixo.
 - **Luz:** a da referência. Padrão: luz de casa, um pouco mais escura, tom amarelado e quente, sombras suaves, sem cara de estúdio. Compare lado a lado com um quadro já aprovado (`frame_aprovado` da config): luz e cor têm que bater.
 - **Pele real**, com poros e textura, nunca pele de plástico.
-- **Não parecer IA:** piscadas e microexpressões naturais; uma fonte de luz que faz sentido no cenário (a janela, a luz do quarto, o LED do espelho); 1 ou 2 objetos de casa no fundo (arara, bolsa na cadeira, planta); uma mão segura o celular e a outra faz um gesto só; balanço leve de mão segurando o celular, nunca câmera de tripé numa selfie.
 - Se a referência mudou ou algo não bate, **pare e pergunte**. Nunca gere com outro corpo ou outro rosto.
+
+## 3a. Nunca cara de IA (regra de todo vídeo)
+
+Todo vídeo tem que passar no teste: **quem rola o feed acha que foi filmado com celular, em casa.** Perfeição de estúdio derruba a venda. Se aparecer qualquer sinal abaixo, o vídeo é reprovado e refeito, nunca entregue "quase natural".
+
+| Sinal que entrega IA | Como corrigir |
+|---|---|
+| Pele lisa, brilhante, de plástico ou com glow | Pele com poros, pequenas marcas e textura; sem filtro de beleza; brilho só onde a luz bate |
+| Olhar parado, sem piscar, sorriso congelado | Piscadas no ritmo normal, olhar que vai do espelho pro celular, microexpressões |
+| Mãos e dedos tortos, anel que some, unha que muda | Mãos com 5 dedos firmes do começo ao fim; acessórios e unhas iguais em todo quadro |
+| Cabelo que derrete, borra ou se mexe sozinho | Fios soltos de verdade; movimento só quando ela se mexe, lento ou parado |
+| Roupa lisa demais, sem dobra, que "flutua" no corpo | Tecido com dobras, vincos e peso; cai e se mexe junto com o corpo |
+| Luz de estúdio, sombra vindo de lugar nenhum | Uma fonte de luz da casa, dita onde fica (janela, abajur, LED do espelho); sombras coerentes |
+| Imagem perfeita demais, nitidez de cinema, fundo desfocado artificial | Cara de câmera de celular: leve granulação, foco e exposição automáticos, fundo nítido do quarto |
+| Câmera parada como tripé numa selfie, câmera lenta | Balanço leve da mão segurando o celular; velocidade real |
+| Reflexo do espelho que não bate com o corpo ou o celular | Reflexo igual à pose, ao celular e à mão que segura |
+| Fundo vazio ou bagunçado de forma estranha | 1 ou 2 objetos de casa (arara, bolsa na cadeira, planta), sem objetos deformados |
+| Movimento robótico, simétrico ou repetido em loop | Gesto humano com pequenas imperfeições: ajeita o cabelo, troca o peso da perna, um gesto por vez |
+| Letras, logos ou números deformados no fundo | Nada escrito na cena; o texto entra só no aplicativo |
+
+Nos prompts, use sempre o bloco de naturalidade de `referencias/prompts.md`. Natural aqui é qualidade de imagem; **não substitui o rótulo de conteúdo de IA**, que continua ligado ao postar (seção 9).
 
 ## 4. Método obrigatório (o único que funciona)
 
@@ -55,7 +90,8 @@ Se a pessoa passou uma modelo, **tudo dela fica igual em todos os vídeos e em t
 3. **Editar a foto de referência da modelo trocando só a roupa ou o produto.** Nunca gerar uma mulher nova "parecida".
 4. Comparar a foto editada com a referência lado a lado (seção 3). Desviou = refazer a edição.
 5. Animar a foto editada (imagem para vídeo), no formato escolhido (seção 6).
-6. Limpar os metadados do vídeo (`python ferramentas/limpa_video.py video.mp4`) e conferir quadro a quadro antes de entregar.
+6. Conferir quadro a quadro contra a seção 3a (nunca cara de IA) e a seção 12.
+7. Limpar os metadados do vídeo (`python ferramentas/limpa_video.py video.mp4`) **sempre**, antes de entregar. Se quem gera é a pessoa (modo prompt), ela recebe a orientação de limpar antes de postar.
 
 Quando a pessoa mandar um vídeo pronto para conferir, **primeiro limpe os metadados e devolva o arquivo limpo**, depois analise.
 
@@ -122,6 +158,13 @@ Entregue **cada item num bloco de código separado, só com o texto, sem rótulo
 4. **Parte 2, texto do link do carrinho:** 1 texto, até 20 caracteres.
 5. **Parte 3, título com SEO + 5 hashtags,** no mesmo bloco.
 6. Música sugerida.
+7. **Limpeza dos metadados (só no modo prompt, sempre por último):** 1 linha em texto normal ("Antes de postar, limpe os metadados do vídeo gerado:") e o comando num bloco só:
+
+```
+python ferramentas/limpa_video.py video.mp4
+```
+
+   Sai um `video_limpo.mp4` na mesma pasta, sem data, aparelho, programa e assinatura do gerador, com a mesma qualidade. Precisa de Python e ffmpeg; se a pessoa não tiver, diga que pode mandar o vídeo que você limpa e devolve. Ao postar, o rótulo de conteúdo de IA continua ligado (seção 9).
 
 Fechamento (texto normal, fora de bloco): 1 linha com o formato, o gatilho de cada frase e o CTA usados.
 
@@ -174,7 +217,7 @@ As regras mudam. Antes de um lote grande, confira a Central do Criador ou o Sell
 - **Frases de risco:** "preço cheio R$...", "corre pro carrinho que vai acabar", "mil pessoas usando" e pergunta sobre o corpo de quem assiste ("sua barriga não some?") só entram se forem verdade e não ofenderem; na dúvida, fora.
 - **Sem apelo de pena** ("me ajuda a vender", história triste para empurrar compra).
 - **Sem mandar para fora:** nada de outro site, WhatsApp, grupo ou "link na bio" em vídeo com produto.
-- **Conteúdo de IA:** quando a modelo é avatar com aparência real, ligar o rótulo de conteúdo gerado por IA ao postar. Vídeo de venda rotulado continua vendendo.
+- **Conteúdo de IA:** quando a modelo é avatar com aparência real, **sempre** ligar o rótulo de conteúdo gerado por IA ao postar. Vídeo de venda rotulado continua vendendo; vídeo realista de IA sem rótulo arrisca a conta. Limpar metadados deixa o arquivo limpo (sem data, aparelho e programa) e não muda essa regra.
 - **Sem voz de IA, narração gravada, slideshow ou imagem parada** em vídeo de compra e em live: o vídeo tem que ter movimento real, cenário real e a modelo usando a peça. Por isso esta skill entrega vídeo mudo ou com som comercial, sem narração.
 - **Menor de idade** nunca vende nem aparece vendendo.
 - **Postagem com produto tem limite diário:** respeite o `limite_videos` da config.

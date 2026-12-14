@@ -41,6 +41,20 @@ Animate this exact photo. Same woman, same body, same face, same makeup, same ou
 
 Todo prompt de vídeo repete, com as palavras do anúncio, a forma, a cor e o tecido da peça e diz que ela não muda em nenhum quadro. Se o gerador mudar a peça no meio, refaça com essa frase mais no começo do prompt.
 
+## Bloco de naturalidade (vai no fim de todo prompt)
+
+Cole no fim de todo prompt de imagem e de vídeo:
+
+```
+Looks like it was filmed on a real phone at home, not a studio and not CGI. Natural skin texture with visible pores and small imperfections, no beauty filter, no glow, no plastic skin. Real fabric with natural creases and weight that moves with her body. Hands with five well-formed fingers in every frame. Natural blinking and small facial expressions. Loose strands of real hair. Slight phone camera grain, automatic focus and exposure, sharp background of the room, no artificial background blur. The mirror reflection matches her pose, the phone and the hand holding it. No on-screen text, no captions, no watermark, no distorted letters or logos.
+```
+
+Para vídeo, acrescente:
+
+```
+Human, slightly imperfect movement, never robotic, symmetrical or looping. Subtle handheld sway from the hand holding the phone. Real-time speed, no slow motion.
+```
+
 ## Truques que evitam cara de IA e bloqueio
 
 - Alguns geradores bloqueiam a palavra "identical". Se bloquear, troque por "consistent with the reference" ou "matching the reference".
@@ -53,4 +67,4 @@ Todo prompt de vídeo repete, com as palavras do anúncio, a forma, a cor e o te
 
 ## Quando o gerador tem limite de caracteres
 
-Corte primeiro os adjetivos de luz e de clima. Nunca corte: identidade fixa (rosto, maquiagem, cabelo, corpo), trava do produto, peça sem logo, celular na mesma mão, flash forte no formato 1, mão longe da barriga e o CTA apontando para baixo e para a esquerda.
+Corte primeiro os adjetivos de luz e de clima; do bloco de naturalidade, mantenha no mínimo "filmed on a real phone at home, natural skin texture with pores, real fabric creases, no beauty filter, no glow". Nunca corte: identidade fixa (rosto, maquiagem, cabelo, corpo), trava do produto, peça sem logo, celular na mesma mão, flash forte no formato 1, mão longe da barriga e o CTA apontando para baixo e para a esquerda.
