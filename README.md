@@ -15,6 +15,12 @@ E o pacote de conversão em 3 partes:
 ## Produtos virais do dia
 Sempre que você chega sem produto, a skill pesquisa e recomenda 10 produtos virais de hoje que cabem no seu nicho, com a fonte de cada dado e sem número inventado.
 
+## Análise do seu perfil
+A skill pede o link público do seu perfil, analisa os vídeos que você já postou (o que performou, ganchos, capas, ritmo, comentários) e diz o que repetir e o que melhorar nos próximos. Só com dados públicos.
+
+## Crescer a conta
+Teste de 3 ganchos por produto, leitura dos números em 48 horas, variações do vídeo que vendeu, calendário de datas comerciais e vídeos respondendo comentários.
+
 ## Formatos
 Selfie no espelho com flash, provador de corpo inteiro (POV), troca de cor, giro mostrando as costas, detalhe na mão e sem rosto.
 
@@ -26,6 +32,8 @@ Selfie no espelho com flash, provador de corpo inteiro (POV), troca de cor, giro
 | `config.exemplo.md` | Modelo da sua configuração (modelo, ferramenta, conta, limites) |
 | `referencias/prompts.md` | Prompts de imagem e vídeo por formato, em inglês |
 | `referencias/exemplo-pacote.md` | Um pacote completo de exemplo |
+| `referencias/analise-perfil.md` | Como analisar os vídeos do seu perfil |
+| `referencias/calendario.md` | Datas comerciais e o que vende em cada uma |
 | `referencias/checklist.md` | Conferência antes de entregar |
 | `referencias/produtos.md` | Pesquisa dos 10 produtos virais do dia e como escolher |
 | `ferramentas/limpa_video.py` | Tira os metadados do vídeo sem perder qualidade |

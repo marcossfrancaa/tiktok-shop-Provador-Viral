@@ -6,6 +6,7 @@ Deixe em branco o que ainda não sabe: a skill pergunta quando precisar.
 ## Conta
 - nome_da_modelo:
 - arroba_da_conta:
+- link_do_perfil:          (link público do perfil, para a análise dos vídeos)
 - tipo: afiliada | seller
 - faz_live: sim | não
 - conta_restrita: sim | não

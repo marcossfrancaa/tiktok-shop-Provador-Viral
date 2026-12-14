@@ -2,6 +2,11 @@
 
 A versão é a data (ano.mês.dia.número).
 
+## 2026.12.14.4
+- Passo padrão novo: análise do perfil público da pessoa (melhores e piores vídeos, gancho, capa, ritmo, comentários), só com dados públicos e sem inventar número. Config ganhou `link_do_perfil`.
+- Nova seção de crescimento: teste de 3 ganchos por produto, leitura dos números em 48 horas, variações do vídeo vencedor, calendário de datas comerciais e vídeos respondendo comentários.
+- Novos: `referencias/analise-perfil.md` e `referencias/calendario.md`.
+
 ## 2026.12.14.3
 - Passo padrão novo: pesquisar e recomendar 10 produtos virais do dia que cabem no nicho da pessoa, com onde pesquisar, nota por critério, 1 linha por produto e fonte de cada dado, sem inventar vendas, preço ou comissão.
 - Config ganhou `ferramentas_de_ranking`.

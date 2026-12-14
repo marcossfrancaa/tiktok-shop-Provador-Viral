@@ -199,6 +199,30 @@ Sempre que a pessoa chegar sem produto definido, ou pedir o que vender, e uma ve
 
 Passo a passo e critérios em `referencias/produtos.md`. Confira se o produto escolhido está na vitrine da conta; se não estiver, avise com o nome exato.
 
-## 15. Quando achar um erro na skill
+## 15. Análise do perfil (passo padrão)
+
+Na primeira conversa, peça o **link do perfil público** da conta (guarde em `link_do_perfil` na config). Analise os últimos vídeos e diga à pessoa o que está funcionando e o que melhorar. Repita uma vez por semana ou quando ela pedir.
+
+- Só dados públicos do perfil, com a data em que você olhou. Nada de login na conta. Vendas e cliques só se a pessoa mandar print do painel dela.
+- **Nunca invente número.** Se o perfil não mostra, diga que não aparece.
+- Compare os 3 melhores e os 3 piores: formato, peça, gancho, frase na tela, capa, ritmo, duração, dia e horário. Leia os comentários: dúvida que se repete vira cena ou frase do próximo vídeo.
+- Entregue: o que repetir, no máximo 3 mudanças concretas e o plano dos próximos 3 vídeos.
+- O que aprendeu vai para `historico.md` e pesa na escolha do próximo formato.
+
+Passo a passo em `referencias/analise-perfil.md`.
+
+## 16. Testar, medir e repetir (como a conta cresce)
+
+1. **Teste de 3 ganchos:** produto novo entra em 3 vídeos com o mesmo formato e 3 ganchos diferentes (frase na tela e primeiro segundo). Espaçados, dentro do limite da conta. O que vencer vira o padrão daquele produto.
+2. **Leitura dos números em 48 horas:** peça à pessoa o print do painel de análise de cada vídeo (retenção, tempo médio assistido, cliques no produto, vendas). Compare com a média da própria conta, nunca com número inventado:
+   - Muita gente sai nos 2 primeiros segundos: o gancho falhou, troque a abertura.
+   - Boa retenção e poucos cliques: a frase, o link do carrinho ou o CTA não convenceram.
+   - Muitos cliques e poucas vendas: o problema é preço, foto, avaliação ou variação no anúncio. Avise e considere trocar de produto.
+   - Diga o que repetir e o que cortar, e guarde em `historico.md`.
+3. **Reaproveitar o vencedor:** vídeo que vendeu vira variações: outra cor do anúncio, outro formato da seção 6, outro gancho, outro dia e horário. Nunca repostar o mesmo arquivo.
+4. **Calendário de datas:** escolha os produtos de cada data comercial 3 a 4 semanas antes e comece a postar 2 a 3 semanas antes. Datas e o que vende em `referencias/calendario.md`.
+5. **Vídeo respondendo comentário:** dúvida que se repete ("veste bem?", "fica curto em quem é alta?", "a cor é essa mesmo?") vira vídeo novo respondendo o comentário pelo recurso de resposta em vídeo do aplicativo, mostrando a resposta no corpo da modelo. Escreva a resposta sem inventar medida ou tamanho que não está no anúncio.
+
+## 17. Quando achar um erro na skill
 
 Esta skill é usada por várias pessoas. Toda correção entra como **regra geral**, nunca específica de um vídeo, produto ou modelo. Atualize o `SKILL.md` ou a referência certa, suba a `VERSAO` (ano.mês.dia.número) e anote no `CHANGELOG.md`.
