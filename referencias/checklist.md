@@ -31,7 +31,8 @@ Marque cada item. Um "não" = refazer. Nunca entregar "quase igual".
 
 ## Produto (qualquer diferença do anúncio = reprovado)
 - [ ] Peça igual à foto da variação exata do link: cor e tom, estampa, tecido, espessura, comprimento, corte, decote, alças, botões, costuras e detalhes
-- [ ] Nada adicionado (brilho, renda, bordado, cinto, acessório, logo, cor) e nada tirado (estampa, logo do fabricante, detalhe)
+- [ ] Nada adicionado (brilho, renda, bordado, cinto, acessório, logo, cor) e nada tirado (estampa, detalhe)
+- [ ] Logo só se está na foto do anúncio, igual em tamanho, lugar e cor; logo deformado, trocado ou inventado = reprovado
 - [ ] Caimento real do anúncio: nada afinado, alongado ou ajustado além do que a peça faz
 - [ ] Só as cores e a quantidade de peças que existem no anúncio
 - [ ] Peça com a mesma forma, cor e tecido em todos os quadros
@@ -46,8 +47,8 @@ Marque cada item. Um "não" = refazer. Nunca entregar "quase igual".
 - [ ] Flash forte estourando no começo (formato selfie)
 - [ ] Comprimento e cor real da peça visíveis
 - [ ] AIDA nos tempos certos
-- [ ] CTA com a mão livre (não a do celular), apontando para baixo, rumo ao canto de baixo à esquerda da tela, onde fica o link do carrinho. Conferido no vídeo final, como aparece no celular. Apontou pra outro lado = reprovado
-- [ ] Mão e dedo do CTA inteiros dentro da tela, na altura do quadril, parados no último segundo
+- [ ] CTA com a mão livre (não a do celular) descendo em movimento até o canto de baixo à esquerda da tela, onde fica o link do carrinho. Conferido no vídeo final, como aparece no celular. Mão parada apontando ou apontou pra outro lado = reprovado
+- [ ] Mão e dedo do CTA inteiros dentro da tela durante toda a descida
 - [ ] Nenhuma mão na barriga
 - [ ] Cabelo sem borrão
 - [ ] Sem texto ou legenda queimados no vídeo

@@ -2,6 +2,10 @@
 
 A versão é a data (ano.mês.dia.número).
 
+## 2026.12.14.10
+- **CTA em movimento:** não é apontar parado. A mão livre desce num movimento claro, do peito até abaixo do quadril, rumo ao canto de baixo à esquerda da tela, chamando pro card do carrinho. Mão parada apontando = reprovado. Trecho fixo dos prompts de vídeo atualizado.
+- **Logo:** só se está na foto do anúncio, copiado da foto (nunca descrito com texto), igual em tamanho, lugar e cor. Logo deformado ou inventado = reprovado; lado da peça sem logo só se o anúncio também mostra esse lado.
+
 ## 2026.12.14.9
 - **Regras absolutas do produto** reescritas com base nas políticas do TikTok Shop (produto diferente da descrição): nunca mudar, adicionar ou tirar nada da peça, caimento real, só as cores e a quantidade do anúncio, produto do vídeo igual ao do link, sem marca de terceiro sem autorização. O rótulo de IA não protege contra produto diferente.
 - Corrigido: a regra antiga mandava tirar logo da peça; agora a peça aparece igual ao anúncio (nunca inventar nem tirar logo ou estampa).
