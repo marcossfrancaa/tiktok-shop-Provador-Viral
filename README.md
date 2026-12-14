@@ -12,6 +12,9 @@ E o pacote de conversão em 3 partes:
 2. **Texto do link do carrinho:** até 20 caracteres, sem o nome da roupa.
 3. **Título com SEO + 5 hashtags** pra colar na descrição.
 
+## Produtos virais do dia
+Sempre que você chega sem produto, a skill pesquisa e recomenda 10 produtos virais de hoje que cabem no seu nicho, com a fonte de cada dado e sem número inventado.
+
 ## Formatos
 Selfie no espelho com flash, provador de corpo inteiro (POV), troca de cor, giro mostrando as costas, detalhe na mão e sem rosto.
 
@@ -24,7 +27,7 @@ Selfie no espelho com flash, provador de corpo inteiro (POV), troca de cor, giro
 | `referencias/prompts.md` | Prompts de imagem e vídeo por formato, em inglês |
 | `referencias/exemplo-pacote.md` | Um pacote completo de exemplo |
 | `referencias/checklist.md` | Conferência antes de entregar |
-| `referencias/produtos.md` | Como escolher produto |
+| `referencias/produtos.md` | Pesquisa dos 10 produtos virais do dia e como escolher |
 | `ferramentas/limpa_video.py` | Tira os metadados do vídeo sem perder qualidade |
 
 ## Instalar

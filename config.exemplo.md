@@ -34,6 +34,7 @@ Deixe em branco o que ainda não sabe: a skill pergunta quando precisar.
 ## Nicho e produtos
 - nicho:                   (ex.: moda feminina, kits básicos)
 - faixa_de_preco_alvo:     (ex.: produtos baratos de impulso)
+- ferramentas_de_ranking:  (as ferramentas de ranking de produtos que você usa, se tiver)
 
 ## Metas (opcional, só para planejar)
 - meta_atual:

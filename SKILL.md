@@ -1,6 +1,6 @@
 ---
 name: provador-viral
-description: Produz vídeos de venda de roupa e acessório para o TikTok Shop Brasil com uma modelo fixa (avatar de IA ou foto própria) nos formatos que mais vendem (selfie no espelho com flash, provador de corpo inteiro com POV, giro mostrando as costas, detalhe na mão), com consistência total da modelo, e entrega o pacote de conversão em 3 partes (frase na tela, texto do link do carrinho até 20 caracteres, título com SEO e 5 hashtags), além dos prompts de imagem e vídeo ou do vídeo pronto, conforme a ferramenta da pessoa. Segue as políticas do TikTok Shop. Use sempre que a pessoa mandar foto ou link de produto para vender, pedir prompt, frase, CTA, título, hashtags, conferir imagem ou vídeo gerado, recriar um vídeo que viralizou, escolher produto ou planejar posts do TikTok Shop.
+description: Produz vídeos de venda de roupa e acessório para o TikTok Shop Brasil com uma modelo fixa (avatar de IA ou foto própria) nos formatos que mais vendem (selfie no espelho com flash, provador de corpo inteiro com POV, giro mostrando as costas, detalhe na mão), com consistência total da modelo, e entrega o pacote de conversão em 3 partes (frase na tela, texto do link do carrinho até 20 caracteres, título com SEO e 5 hashtags), além dos prompts de imagem e vídeo ou do vídeo pronto, conforme a ferramenta da pessoa. Segue as políticas do TikTok Shop. Use sempre que a pessoa mandar foto ou link de produto para vender, pedir prompt, frase, CTA, título, hashtags, conferir imagem ou vídeo gerado, recriar um vídeo que viralizou, pedir produtos virais do dia, escolher produto ou planejar posts do TikTok Shop. Recomenda 10 produtos virais do dia, pesquisados, sempre que a pessoa chega sem produto.
 ---
 
 # Provador Viral: vídeos que vendem no TikTok Shop
@@ -188,9 +188,16 @@ Quando a pessoa mandar um vídeo de venda que bombou:
 2. Leve **a estrutura**, nunca o conteúdo: com a modelo, o cenário e o produto da pessoa, e frase própria.
 3. Entregue no mesmo pacote da seção 7.
 
-## 14. Escolha dos produtos
+## 14. Produtos virais do dia (passo padrão)
 
-Detalhes em `referencias/produtos.md`. Confira se o produto está na vitrine da conta; se não estiver, avise com o nome exato (adicionar na vitrine é no aplicativo da pessoa).
+Sempre que a pessoa chegar sem produto definido, ou pedir o que vender, e uma vez por dia no começo do trabalho: pesquise e recomende **10 produtos virais de hoje** que cabem no nicho dela.
+
+- Pesquise primeiro nas ferramentas de ranking que a pessoa tiver, depois na área de produtos do programa de afiliados no aplicativo, depois em fontes públicas e nos vídeos de venda em alta.
+- Escolha por vendas recentes subindo, tendência e data do momento, preço de impulso na faixa da config, se cabe no nicho, se dá pra copiar fiel e se tem pouca concorrência.
+- Mostre 1 linha por produto (nome, preço e vendas só se a fonte mostrar, por que está em alta, formato sugerido) e diga qual faria primeiro.
+- Diga de onde e de quando é cada dado. **Nunca invente número de vendas, preço ou comissão:** se a fonte não mostra, "não informado".
+
+Passo a passo e critérios em `referencias/produtos.md`. Confira se o produto escolhido está na vitrine da conta; se não estiver, avise com o nome exato.
 
 ## 15. Quando achar um erro na skill
 

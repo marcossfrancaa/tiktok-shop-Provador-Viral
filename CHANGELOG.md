@@ -2,6 +2,10 @@
 
 A versão é a data (ano.mês.dia.número).
 
+## 2026.12.14.3
+- Passo padrão novo: pesquisar e recomendar 10 produtos virais do dia que cabem no nicho da pessoa, com onde pesquisar, nota por critério, 1 linha por produto e fonte de cada dado, sem inventar vendas, preço ou comissão.
+- Config ganhou `ferramentas_de_ranking`.
+
 ## 2026.12.14.2
 - Novo nome: **Provador Viral** (`provador-viral`).
 - Consistência total da modelo: rosto, maquiagem, unhas, cabelo, corpo, celular na mão, cenário e luz iguais em todo vídeo.
