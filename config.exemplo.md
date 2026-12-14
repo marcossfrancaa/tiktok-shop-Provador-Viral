@@ -19,6 +19,7 @@ Deixe em branco o que ainda não sabe: a skill pergunta quando precisar.
 
 ## Modelo
 - foto_referencia:         (caminho da foto oficial e única da modelo)
+- fotos_angulos:           (opcional, mas ajuda muito: 3 ou 4 fotos da MESMA modelo no mesmo visual, de frente, três quartos, perfil e corpo inteiro)
 - avatar_de_ia: sim | não  (se sim, ligar o rótulo de conteúdo de IA ao postar)
 - cabelo:                  (ex.: rabo de cavalo alto, castanho escuro)
 - maquiagem:               (ex.: pele natural, delineado fino, batom nude)

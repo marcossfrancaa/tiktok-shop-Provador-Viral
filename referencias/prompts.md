@@ -3,13 +3,45 @@
 Sempre em inglês. Nunca coloque proporção, formato ou resolução: a pessoa escolhe na ferramenta.
 Troque o que está entre `[ ]` pelos dados da config e do anúncio. Nunca descreva logo ou marca.
 
+## Bloco de identidade (vai em todo prompt, sempre igual)
+
+Nunca descreva o rosto com palavras: ele vem da foto. Esta frase de trava entra, palavra por palavra, no fim de todo prompt de imagem e de vídeo:
+
+```
+She is the same woman from the first image: identical face shape, eyes, eyebrows, nose, lips, moles and freckles, same hairline and hair part, same skin tone, same body shape and proportions. Do not beautify, slim, reshape or change her in any way.
+```
+
+Se mandar fotos de ângulo, acrescente:
+
+```
+The third and following images show the same woman from other angles; use them only to keep her face, hair and body exactly the same.
+```
+
+## Bloco de pele real (vai em todo prompt)
+
+```
+Real, unretouched skin: visible pores, fine vellus hair on the cheeks and jawline, slight natural redness and tone variation on the cheeks and nose, a light natural sheen on the forehead and nose, small natural asymmetry, the same moles and marks as in the reference. No beauty filter, no airbrushing, no smoothing, no makeup heavier than in the reference.
+```
+
+Palavras que alisam a pele e **nunca entram**: flawless, perfect skin, smooth skin, porcelain, glowing, beautiful, glamour, beauty shot, studio, 8k, ultra HD, masterpiece, hyperrealistic, cinematic, soft light, airbrushed.
+
+Campo de prompt negativo (onde a ferramenta tiver):
+
+```
+airbrushed, plastic skin, waxy skin, smooth skin, beauty filter, CGI, doll-like, symmetrical face, different face, different woman
+```
+
 ## Prompt da imagem (editar a foto de referência)
 
-Mande junto: a foto de referência da modelo e a foto da variação exata do anúncio.
+Mande nesta ordem: 1) a foto de referência da modelo, 2) a foto da variação exata do anúncio, 3) as fotos de ângulo da mesma modelo, se tiver. Junte no fim do prompt, no mesmo bloco de código da entrega, o bloco de identidade, o de pele real e o de naturalidade: a pessoa copia um bloco só.
 
 ```
-Edit the first image (the reference photo of the woman). Keep EVERYTHING identical: same face, same body shape and proportions, same skin with real pores, same hair ([cabelo]), same jewelry ([acessorios]), same phone ([celular]) held in the same hand, same pose in front of the same mirror, same room ([cenario]). Change ONLY her outfit: she now wears [descrição da peça com as palavras do anúncio: tecido, cor, corte, detalhes], exactly as in the second image, plain fabric with no logo, no brand, no print that is not in the listing. Complete the look with [peça complementar neutra e discreta], fitted and elegant, so it does not look like a second product. Same makeup ([maquiagem]), same nail color. [enquadramento do formato: waist-up mirror selfie with a strong phone flash bursting white on the side of her face near the phone | full-body mirror selfie from head to feet, shoes visible, the phone in front of her face hiding part of it]. Warm, slightly dim yellowish bedroom light, soft shadows, natural home look, not a studio. Hands, fingers, rings and nails perfectly formed.
+Edit the first image (the reference photo of the woman). Only edit, do not create a new person. Keep EVERYTHING identical: same face, same body shape and proportions, same unretouched skin with visible pores, same hair ([cabelo]), same jewelry ([acessorios]), same phone ([celular]) held in the same hand, same pose in front of the same mirror, same room ([cenario]). Change ONLY her outfit: she now wears [descrição da peça com as palavras do anúncio: tecido, cor, corte, detalhes], exactly as in the second image, plain fabric with no logo, no brand, no print that is not in the listing. Complete the look with [peça complementar neutra e discreta], fitted and elegant, so it does not look like a second product. Same makeup ([maquiagem]), same nail color. [enquadramento do formato: waist-up mirror selfie with a strong phone flash bursting white on the side of her face near the phone | full-body mirror selfie from head to feet, shoes visible, the phone in front of her face hiding part of it]. Warm, slightly dim yellowish bedroom light from a lamp on one side, natural shadows that show the skin texture, natural home look, not a studio. Hands, fingers, rings and nails perfectly formed.
 ```
+
+## Prompts de vídeo
+
+Sempre a partir da foto editada e aprovada (imagem para vídeo). Junte no fim de cada prompt de vídeo, no mesmo bloco de código da entrega, o bloco de identidade, o de pele real e o de naturalidade.
 
 ## Prompt do vídeo, formato 1: selfie no espelho com flash (animar a foto editada)
 
@@ -53,7 +85,7 @@ Todo prompt de vídeo repete, com as palavras do anúncio, a forma, a cor e o te
 
 ## Bloco de naturalidade (vai no fim de todo prompt)
 
-Cole no fim de todo prompt de imagem e de vídeo:
+Entra no fim de todo prompt de imagem e de vídeo, no mesmo bloco:
 
 ```
 Looks like it was filmed on a real phone at home, not a studio and not CGI. Natural skin texture with visible pores and small imperfections, no beauty filter, no glow, no plastic skin. Real fabric with natural creases and weight that moves with her body. Hands with five well-formed fingers in every frame. Natural blinking and small facial expressions. Loose strands of real hair. Slight phone camera grain, automatic focus and exposure, sharp background of the room, no artificial background blur. The mirror reflection matches her pose, the phone and the hand holding it. No on-screen text, no captions, no watermark, no distorted letters or logos.
@@ -77,4 +109,4 @@ Human, slightly imperfect movement, never robotic, symmetrical or looping. Subtl
 
 ## Quando o gerador tem limite de caracteres
 
-Corte primeiro os adjetivos de luz e de clima; do bloco de naturalidade, mantenha no mínimo "filmed on a real phone at home, natural skin texture with pores, real fabric creases, no beauty filter, no glow". Nunca corte: identidade fixa (rosto, maquiagem, cabelo, corpo), trava do produto, peça sem logo, celular na mesma mão, flash forte no formato 1, mão longe da barriga e o gesto do CTA inteiro (mão livre, para baixo, rumo ao canto de baixo à esquerda da tela, mão visível).
+Corte primeiro os adjetivos de luz e de clima; do bloco de identidade, mantenha no mínimo "same woman from the first image, identical face, same body, do not beautify or change her"; do bloco de pele, "real unretouched skin, visible pores, vellus hair, no beauty filter, no smoothing"; do bloco de naturalidade, mantenha no mínimo "filmed on a real phone at home, natural skin texture with pores, real fabric creases, no beauty filter, no glow". Nunca corte: identidade fixa (rosto, maquiagem, cabelo, corpo), trava do produto, peça sem logo, celular na mesma mão, flash forte no formato 1, mão longe da barriga e o gesto do CTA inteiro (mão livre, para baixo, rumo ao canto de baixo à esquerda da tela, mão visível).

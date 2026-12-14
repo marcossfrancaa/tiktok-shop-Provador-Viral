@@ -2,6 +2,11 @@
 
 A versão é a data (ano.mês.dia.número).
 
+## 2026.12.14.8
+- Seção nova **Identidade travada e pele real**: kit da modelo com fotos de ângulo, ordem das imagens, editar em vez de gerar, não descrever o rosto com palavras, vídeo sempre a partir da foto aprovada, conferência em 3 pontos do vídeo.
+- Pele real: textura com poros, penugem e variação de cor, luz de lado, lista de palavras que alisam a pele e nunca entram, prompt negativo pronto, examinar a pele de perto antes de animar.
+- Blocos fixos de identidade e de pele real em `referencias/prompts.md`; checklist reprova rosto diferente e pele lisa; config ganhou `fotos_angulos`.
+
 ## 2026.12.14.7
 - **Gesto do CTA corrigido:** a modelo aponta com a mão livre, para baixo, rumo ao canto de baixo à esquerda da tela, onde o aplicativo mostra o link do carrinho. A direção é conferida no vídeo final, e o prompt descreve tudo pela posição na tela, porque o espelho inverte os lados.
 - Trecho fixo do CTA em inglês pra todo prompt de vídeo, regra pra quando a mão livre fica do lado direito da tela, e conferência no checklist (apontou pra outro lado = reprovado).

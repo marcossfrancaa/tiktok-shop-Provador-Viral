@@ -68,7 +68,7 @@ Todo vídeo tem que passar no teste: **quem rola o feed acha que foi filmado com
 
 | Sinal que entrega IA | Como corrigir |
 |---|---|
-| Pele lisa, brilhante, de plástico ou com glow | Pele com poros, pequenas marcas e textura; sem filtro de beleza; brilho só onde a luz bate |
+| Pele lisa, brilhante, de plástico ou com glow | Pele com poros, penugem, pequenas marcas e textura; luz de lado; sem filtro de beleza; brilho só onde a luz bate (seção 3b) |
 | Olhar parado, sem piscar, sorriso congelado | Piscadas no ritmo normal, olhar que vai do espelho pro celular, microexpressões |
 | Mãos e dedos tortos, anel que some, unha que muda | Mãos com 5 dedos firmes do começo ao fim; acessórios e unhas iguais em todo quadro |
 | Cabelo que derrete, borra ou se mexe sozinho | Fios soltos de verdade; movimento só quando ela se mexe, lento ou parado |
@@ -82,6 +82,29 @@ Todo vídeo tem que passar no teste: **quem rola o feed acha que foi filmado com
 | Letras, logos ou números deformados no fundo | Nada escrito na cena; o texto entra só no aplicativo |
 
 Nos prompts, use sempre o bloco de naturalidade de `referencias/prompts.md`. Natural aqui é qualidade de imagem; **não substitui o rótulo de conteúdo de IA**, que continua ligado ao postar (seção 9).
+
+## 3b. Identidade travada e pele real (como fazer nos geradores)
+
+Os geradores (Nano Banana, Veo/Flow, Kling, Grok e outros) reinventam a pessoa a cada pedido e puxam a pele pra lisa, porque aprenderam com foto retocada. Estas regras seguram rosto, corpo e pele. **Rosto diferente ou pele lisa = reprovado, sem exceção.**
+
+**Travar a identidade**
+- **Kit da modelo:** a foto oficial (`foto_referencia`) e, se der, mais 3 ou 4 fotos da mesma modelo no mesmo visual (`fotos_angulos`): rosto de frente, três quartos, perfil e corpo inteiro; costas se o formato mostra as costas. Ângulo que nenhuma foto mostra, o gerador inventa. Fotos nítidas, bem iluminadas, sem filtro e sem fundo poluído.
+- **Ordem das imagens:** 1ª a foto que vai ser editada (a modelo), 2ª a foto da variação do anúncio, depois as fotos de ângulo. O prompt diz o papel de cada uma pela posição ("the first image", "the second image").
+- **Editar, nunca gerar do zero:** a roupa entra editando a foto da modelo (seção 4). Pedir "a woman like her" gera outra pessoa.
+- **Não descrever o rosto com palavras:** o rosto vem da foto. Descrever ("blue eyes, small nose") faz o gerador inventar um rosto parecido. Use "the same woman from the first image" e uma frase de trava que lista o que não muda.
+- **O prompt gasta palavras com o que muda** (roupa, pose, gesto) e repete sempre a mesma frase de trava, palavra por palavra, em todo vídeo.
+- **Vídeo sempre a partir da foto aprovada** (imagem para vídeo), com prompt só de movimento. Onde a ferramenta aceita várias referências (ex.: ingredientes no Flow), junte a foto aprovada e as fotos de ângulo.
+- **Cortes e troca de cor:** cada clipe sai da foto aprovada daquela cor, ou do último quadro do clipe anterior. Nunca de uma geração nova sem referência.
+- **Conferir em 3 pontos do vídeo** (começo, meio e fim) contra a foto oficial: formato do rosto, olhos, nariz, boca, sobrancelha, sinais, linha do cabelo e repartido, e as proporções do corpo. Mudou em qualquer ponto = reprovado.
+
+**Pele real, nunca lisa**
+- **Peça a textura com palavras de foto real:** poros visíveis, pelinhos finos no rosto (penugem), leve variação de cor nas bochechas e no nariz, pequena assimetria, brilho natural e leve na testa e no nariz, sinais e marquinhas da referência.
+- **Luz de lado, não de frente chapada:** a luz de casa vindo de um lado (abajur, janela) mostra os poros; luz de frente e suave achata a pele e deixa lisa. No formato com flash, o flash bate de frente: peça o estouro de luz no lado do rosto perto do celular e "visible skin texture, not overexposed".
+- **Não usar palavras que alisam:** "flawless", "perfect skin", "smooth skin", "porcelain", "glowing", "beautiful", "glamour", "beauty shot", "studio", "8k", "ultra HD", "masterpiece", "hyperrealistic", "cinematic", "soft light", "airbrushed". Onde a ferramenta tem campo de prompt negativo, coloque "airbrushed, plastic skin, waxy, smooth skin, beauty filter, CGI, doll-like".
+- **Enquadramento:** quanto mais longe, mais lisa a pele sai. Prefira meio corpo nos formatos de selfie e não abra demais o quadro.
+- **Gere a foto primeiro e examine a pele de perto** (zoom no rosto) antes de animar. Foto aprovada com textura segura a textura no vídeo; foto lisa só piora no vídeo.
+
+Blocos prontos de identidade e de pele em `referencias/prompts.md`.
 
 ## 4. Método obrigatório (o único que funciona)
 

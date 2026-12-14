@@ -3,6 +3,10 @@
 Marque cada item. Um "não" = refazer. Nunca entregar "quase igual".
 
 ## Modelo
+- [ ] Rosto igual à foto oficial no começo, no meio e no fim do vídeo (formato do rosto, olhos, sobrancelha, nariz, boca, sinais, linha do cabelo). Rosto diferente = reprovado
+- [ ] Pele com poros, penugem e variação de cor, como foto sem retoque. Pele lisa ou de plástico = reprovado
+- [ ] Prompt sem palavras que alisam (flawless, perfect skin, glowing, studio, 8k, cinematic, soft light...)
+- [ ] Bloco de identidade e bloco de pele real colados no prompt
 - [ ] Rosto e maquiagem iguais à referência
 - [ ] Cor das unhas igual
 - [ ] Corpo igual à referência (quadril, cintura, busto e coxa em relação à cabeça), no começo e no meio do vídeo
