@@ -2,6 +2,13 @@
 
 A versão é a data (ano.mês.dia.número).
 
+## 2026.12.14.9
+- **Regras absolutas do produto** reescritas com base nas políticas do TikTok Shop (produto diferente da descrição): nunca mudar, adicionar ou tirar nada da peça, caimento real, só as cores e a quantidade do anúncio, produto do vídeo igual ao do link, sem marca de terceiro sem autorização. O rótulo de IA não protege contra produto diferente.
+- Corrigido: a regra antiga mandava tirar logo da peça; agora a peça aparece igual ao anúncio (nunca inventar nem tirar logo ou estampa).
+- **Cenário fixo:** nada de fundo ou objeto novo, nada no cenário que pareça parte do produto.
+- Trava do produto e do cenário em inglês pra todo prompt; checklist com 9 conferências do produto (qualquer diferença = reprovado); conteúdo original e divulgação de IA nas políticas.
+- Prompts seguem em texto corrido: JSON não melhora a fidelidade nesses geradores e gasta caracteres; a skill usa uma ficha interna em ordem fixa antes de escrever.
+
 ## 2026.12.14.8
 - Seção nova **Identidade travada e pele real**: kit da modelo com fotos de ângulo, ordem das imagens, editar em vez de gerar, não descrever o rosto com palavras, vídeo sempre a partir da foto aprovada, conferência em 3 pontos do vídeo.
 - Pele real: textura com poros, penugem e variação de cor, luz de lado, lista de palavras que alisam a pele e nunca entram, prompt negativo pronto, examinar a pele de perto antes de animar.

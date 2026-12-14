@@ -104,7 +104,7 @@ Os geradores (Nano Banana, Veo/Flow, Kling, Grok e outros) reinventam a pessoa a
 - **Enquadramento:** quanto mais longe, mais lisa a pele sai. Prefira meio corpo nos formatos de selfie e não abra demais o quadro.
 - **Gere a foto primeiro e examine a pele de perto** (zoom no rosto) antes de animar. Foto aprovada com textura segura a textura no vídeo; foto lisa só piora no vídeo.
 
-Blocos prontos de identidade e de pele em `referencias/prompts.md`.
+Blocos prontos de identidade e de pele em `referencias/prompts.md`. Prompts sempre em texto corrido (JSON não melhora a fidelidade nestes geradores; veja o porquê em `referencias/prompts.md`).
 
 ## 4. Método obrigatório (o único que funciona)
 
@@ -120,12 +120,26 @@ Quando a pessoa mandar um vídeo pronto para conferir, **primeiro limpe os metad
 
 ## 5. Regras absolutas do produto
 
-- A peça do vídeo é copiada da **foto exata da variação** do anúncio. Forma, cor, tecido e detalhes travados do primeiro ao último quadro.
-- Se o anúncio mostra outra peça junto, ela tem que ser igual à do anúncio. Se só uma peça é vendida, deixar claro qual é a peça do carrinho.
-- **Nunca logo:** a peça do vídeo é sempre lisa, sem marca, mesmo que o produto real tenha logo.
-- A peça que **não** é o produto (ex.: a calça quando se vende a blusa) é neutra e discreta, nunca parecendo um segundo produto à venda.
-- **Estilo:** a modelo sempre na melhor versão: arrumada, roupa bem ajustada ao corpo. A peça complementar monta um look no mesmo nível.
-- Kit com várias peças: mostrar que é kit (peças dobradas na cama, ou cortes trocando de cor na mesma pose).
+As políticas do TikTok Shop tratam qualquer diferença entre o vídeo e o que o cliente recebe como **"produto diferente da descrição"**: tira o link do carrinho, derruba a distribuição e desconta pontos da conta. O rótulo de IA **não protege** contra isso. Regra da skill: **qualquer diferença do anúncio = reprovado, refazer.**
+
+**Nunca mudar o produto**
+- A peça é copiada da **foto exata da variação** que vai no link: cor, tom, estampa, tecido, textura, espessura, comprimento, corte, decote, alça, botão, zíper, bolso, costura, aplique e tamanho do kit. Travados do primeiro ao último quadro.
+- **Nunca adicionar nada** que o anúncio não tem: brilho, renda, bordado, forro, bojo, cinto, laço, acessório, outra cor, peça a mais no kit ou função que ele não faz. Nem "pra ficar mais bonito".
+- **Nunca tirar nada** que o anúncio tem: se a peça real tem estampa, etiqueta aparente ou logo do próprio fabricante, aparece igual. Nunca inventar logo ou marca que não está no anúncio.
+- **Caimento real:** a peça veste como no anúncio. Oversized fica larga, tecido fino fica fino, transparência aparece se existe. Nunca afinar, alongar ou "ajustar" a peça no corpo além do que ela faz.
+- **Quantidade e cores:** o vídeo mostra só as cores e a quantidade que existem no anúncio. Kit de 3 é kit de 3; anúncio com 3 cores nunca vira 4 no vídeo.
+- **Produto do vídeo = produto do link:** nunca mostrar um modelo e linkar outro, nem mostrar uma versão melhor do que a que está à venda.
+- **Marca de terceiro:** produto com marca famosa que a pessoa não tem autorização para vender fica de fora (risco de propriedade intelectual e falsificação). Escolha outro produto.
+
+**Nunca mudar o cenário**
+- O cenário é o da referência da modelo, igual em todo vídeo (seção 3). Nada de fundo novo, objeto novo em destaque ou troca de quarto sem a pessoa pedir.
+- Nada no cenário que pareça fazer parte do produto ou do kit (outra bolsa, outro sapato, caixa de marca). A peça complementar é neutra e discreta.
+
+**Nunca prometer o que a peça não faz**
+- Sem antes e depois, sem efeito de modelar ou emagrecer, sem filtro que muda a peça ou o corpo, sem alegação de saúde, sem "100%", "garantido" ou "resultado na hora".
+- Preço, desconto, frete e brinde só como estão no anúncio agora.
+
+**Estilo dentro da regra:** a modelo arrumada e o look bonito, mas o que vende é a peça como ela é. Kit com várias peças: mostrar que é kit (peças dobradas na cama ou cortes trocando de cor na mesma pose), só com as cores do kit.
 
 ## 6. Formatos que vendem (escolha 1 por vídeo e varie)
 
@@ -246,12 +260,13 @@ Exemplo completo em `referencias/exemplo-pacote.md`.
 
 As regras mudam. Antes de um lote grande, confira a Central do Criador ou o Seller Center no aplicativo. O que vale como regra fixa nesta skill:
 
-- **Fiel ao produto:** vídeo, capa, título e descrição mostram exatamente o que chega. Nada de antes e depois exagerado ou transformação do corpo.
+- **Fiel ao produto (seção 5):** vídeo, capa, título e descrição mostram exatamente o que chega. Mudar tamanho, cor, material, forma, quantidade ou função com IA conta como "produto diferente da descrição", com ou sem rótulo de IA. Sem antes e depois e sem transformação do corpo.
+- **Conteúdo original:** nunca repostar o mesmo vídeo nem repetir o mesmo roteiro; cada vídeo muda formato, gancho, frase e gesto (seção 6).
 - **Sem promessa falsa:** proibido "menor preço", "mais barato que em qualquer lugar", cupom que não existe, escassez inventada e alegação sem prova (emagrece, modela 3 números etc.).
 - **Frases de risco:** "preço cheio R$...", "corre pro carrinho que vai acabar", "mil pessoas usando" e pergunta sobre o corpo de quem assiste ("sua barriga não some?") só entram se forem verdade e não ofenderem; na dúvida, fora.
 - **Sem apelo de pena** ("me ajuda a vender", história triste para empurrar compra).
 - **Sem mandar para fora:** nada de outro site, WhatsApp, grupo ou "link na bio" em vídeo com produto.
-- **Conteúdo de IA:** quando a modelo é avatar com aparência real, **sempre** ligar o rótulo de conteúdo gerado por IA ao postar. Vídeo de venda rotulado continua vendendo; vídeo realista de IA sem rótulo arrisca a conta. Limpar metadados deixa o arquivo limpo (sem data, aparelho e programa) e não muda essa regra.
+- **Conteúdo de IA:** quando a modelo é avatar com aparência real, **sempre** ligar o rótulo de conteúdo gerado por IA ao postar (deixar de divulgar IA com papel importante é violação). Vídeo de venda rotulado continua vendendo; vídeo realista de IA sem rótulo arrisca a conta. Limpar metadados deixa o arquivo limpo (sem data, aparelho e programa) e não muda essa regra.
 - **Sem voz de IA, narração gravada, slideshow ou imagem parada** em vídeo de compra e em live: o vídeo tem que ter movimento real, cenário real e a modelo usando a peça. Por isso esta skill entrega vídeo mudo ou com som comercial, sem narração.
 - **Menor de idade** nunca vende nem aparece vendendo.
 - **Postagem com produto tem limite diário:** respeite o `limite_videos` da config.

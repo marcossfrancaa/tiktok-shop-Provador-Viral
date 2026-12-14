@@ -1,7 +1,25 @@
 # Modelos de prompt
 
 Sempre em inglês. Nunca coloque proporção, formato ou resolução: a pessoa escolhe na ferramenta.
-Troque o que está entre `[ ]` pelos dados da config e do anúncio. Nunca descreva logo ou marca.
+Troque o que está entre `[ ]` pelos dados da config e do anúncio. Nunca invente logo ou marca; se a peça real tem estampa ou logo do fabricante, descreva igual ao anúncio.
+
+## Formato do prompt: texto corrido, não JSON
+
+Prompt em JSON (campos como "subject", "camera", "lighting") **não melhora** a fidelidade nem a consistência nestes geradores:
+- O guia oficial do Nano Banana pede descrição narrativa em frases e, na edição, dizer o que muda e o que fica igual. Testes lado a lado em JSON e em texto deram imagens iguais, só com a variação normal do gerador.
+- Veo/Flow, Kling e Grok entendem o JSON como texto comum: as chaves, aspas e chaves de bloco não têm sentido visual, só gastam caracteres. Nas ferramentas com limite de caracteres, isso tira espaço das travas que importam.
+- O que trava o produto e a modelo são as fotos de referência, a edição em vez de geração e as frases de trava repetidas iguais.
+
+Como usar a ideia de estrutura sem perder nada: antes de escrever, a skill preenche por dentro a ficha abaixo, campo por campo, e só então escreve o prompt em texto corrido, um bloco só, nesta ordem. Assim nenhum item fica de fora.
+
+1. Imagens e papel de cada uma (1ª modelo, 2ª anúncio, depois ângulos)
+2. O que muda (só a peça, com as palavras do anúncio) e a trava do produto e do cenário
+3. Formato, enquadramento e ação por tempo (vídeo)
+4. Luz da casa, de um lado
+5. Gesto do CTA (vídeo)
+6. Bloco de identidade, bloco de pele real, bloco de naturalidade
+
+Se a pessoa pedir JSON mesmo assim, entregue em JSON com os mesmos campos e o mesmo texto, num bloco só, em inglês e sem proporção.
 
 ## Bloco de identidade (vai em todo prompt, sempre igual)
 
@@ -36,7 +54,7 @@ airbrushed, plastic skin, waxy skin, smooth skin, beauty filter, CGI, doll-like,
 Mande nesta ordem: 1) a foto de referência da modelo, 2) a foto da variação exata do anúncio, 3) as fotos de ângulo da mesma modelo, se tiver. Junte no fim do prompt, no mesmo bloco de código da entrega, o bloco de identidade, o de pele real e o de naturalidade: a pessoa copia um bloco só.
 
 ```
-Edit the first image (the reference photo of the woman). Only edit, do not create a new person. Keep EVERYTHING identical: same face, same body shape and proportions, same unretouched skin with visible pores, same hair ([cabelo]), same jewelry ([acessorios]), same phone ([celular]) held in the same hand, same pose in front of the same mirror, same room ([cenario]). Change ONLY her outfit: she now wears [descrição da peça com as palavras do anúncio: tecido, cor, corte, detalhes], exactly as in the second image, plain fabric with no logo, no brand, no print that is not in the listing. Complete the look with [peça complementar neutra e discreta], fitted and elegant, so it does not look like a second product. Same makeup ([maquiagem]), same nail color. [enquadramento do formato: waist-up mirror selfie with a strong phone flash bursting white on the side of her face near the phone | full-body mirror selfie from head to feet, shoes visible, the phone in front of her face hiding part of it]. Warm, slightly dim yellowish bedroom light from a lamp on one side, natural shadows that show the skin texture, natural home look, not a studio. Hands, fingers, rings and nails perfectly formed.
+Edit the first image (the reference photo of the woman). Only edit, do not create a new person. Keep EVERYTHING identical: same face, same body shape and proportions, same unretouched skin with visible pores, same hair ([cabelo]), same jewelry ([acessorios]), same phone ([celular]) held in the same hand, same pose in front of the same mirror, same room ([cenario]). Change ONLY her outfit: she now wears [descrição da peça com as palavras do anúncio: tecido, cor, corte, detalhes], exactly as in the second image, with no logo, brand or print that is not in the listing and nothing added or removed. Complete the look with [peça complementar neutra e discreta], fitted and elegant, so it does not look like a second product. Same makeup ([maquiagem]), same nail color. [enquadramento do formato: waist-up mirror selfie with a strong phone flash bursting white on the side of her face near the phone | full-body mirror selfie from head to feet, shoes visible, the phone in front of her face hiding part of it]. Warm, slightly dim yellowish bedroom light from a lamp on one side, natural shadows that show the skin texture, natural home look, not a studio. Hands, fingers, rings and nails perfectly formed.
 ```
 
 ## Prompts de vídeo
@@ -79,9 +97,15 @@ O final de todo prompt de vídeo usa este trecho fixo (seção "Gesto do CTA" do
 
 Se a mão livre aparece do lado direito da tela, acrescente: "She brings her free hand low across the front of her thigh, without covering the [peça], to point at the bottom-left corner of the frame." Nunca escreva "her left hand" ou "to her left": no espelho isso inverte.
 
-## Trava do produto (vale para todo prompt)
+## Trava do produto e do cenário (vale para todo prompt)
 
-Todo prompt de vídeo repete, com as palavras do anúncio, a forma, a cor e o tecido da peça e diz que ela não muda em nenhum quadro. Se o gerador mudar a peça no meio, refaça com essa frase mais no começo do prompt.
+Todo prompt de imagem e de vídeo repete, com as palavras do anúncio, a forma, a cor e o tecido da peça e diz que ela não muda. Entra no mesmo bloco, logo depois da descrição da peça:
+
+```
+The [peça] must match the second image exactly: same color and shade, same print, same fabric and thickness, same length, cut, neckline, straps, buttons, seams and details, same fit on the body. Do not add, remove or improve anything: no extra shine, lace, embroidery, belt, accessory, logo or color. Show only the colors and the number of pieces in the listing. The [peça] keeps exactly the same shape, color and fabric in every frame. The room stays exactly as in the first image, with no new objects.
+```
+
+Se o gerador mudar a peça no meio, refaça com esse trecho mais no começo do prompt.
 
 ## Bloco de naturalidade (vai no fim de todo prompt)
 
@@ -109,4 +133,4 @@ Human, slightly imperfect movement, never robotic, symmetrical or looping. Subtl
 
 ## Quando o gerador tem limite de caracteres
 
-Corte primeiro os adjetivos de luz e de clima; do bloco de identidade, mantenha no mínimo "same woman from the first image, identical face, same body, do not beautify or change her"; do bloco de pele, "real unretouched skin, visible pores, vellus hair, no beauty filter, no smoothing"; do bloco de naturalidade, mantenha no mínimo "filmed on a real phone at home, natural skin texture with pores, real fabric creases, no beauty filter, no glow". Nunca corte: identidade fixa (rosto, maquiagem, cabelo, corpo), trava do produto, peça sem logo, celular na mesma mão, flash forte no formato 1, mão longe da barriga e o gesto do CTA inteiro (mão livre, para baixo, rumo ao canto de baixo à esquerda da tela, mão visível).
+Corte primeiro os adjetivos de luz e de clima; do bloco de identidade, mantenha no mínimo "same woman from the first image, identical face, same body, do not beautify or change her"; do bloco de pele, "real unretouched skin, visible pores, vellus hair, no beauty filter, no smoothing"; do bloco de naturalidade, mantenha no mínimo "filmed on a real phone at home, natural skin texture with pores, real fabric creases, no beauty filter, no glow". Nunca corte: identidade fixa (rosto, maquiagem, cabelo, corpo), trava do produto e do cenário (nada adicionado, tirado ou mudado na peça), celular na mesma mão, flash forte no formato 1, mão longe da barriga e o gesto do CTA inteiro (mão livre, para baixo, rumo ao canto de baixo à esquerda da tela, mão visível).

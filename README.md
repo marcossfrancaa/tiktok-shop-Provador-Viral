@@ -50,7 +50,7 @@ Selfie no espelho com flash, provador de corpo inteiro (POV), troca de cor, giro
 ## Regras que não mudam
 - Vídeo nunca com cara de IA: tem que parecer filmado com celular, em casa (pele real, luz de casa, movimento humano). No modo prompt, a entrega sempre termina com o comando pra limpar os metadados antes de postar.
 - A modelo é sempre a mesma da sua foto de referência. Nunca uma mulher nova "parecida".
-- A peça é sempre a da variação exata do anúncio, lisa, sem logo.
+- A peça é sempre a da variação exata do link, sem mudar, tirar ou adicionar nada, num cenário que não muda. Qualquer diferença do anúncio reprova o vídeo.
 - Nada de preço, desconto, cupom, estoque, vendas ou avaliações inventados.
 - Segue as políticas do TikTok Shop: sem promessa falsa, sem mandar pra fora, sem voz de IA, com rótulo de IA quando a modelo é avatar.
 - Vídeo sem texto queimado: você coloca a frase no aplicativo.

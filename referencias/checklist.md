@@ -29,10 +29,15 @@ Marque cada item. Um "não" = refazer. Nunca entregar "quase igual".
 - [ ] Movimento humano, sem loop, sem robô, sem câmera lenta
 - [ ] Nada escrito ou deformado no fundo
 
-## Produto
-- [ ] Peça igual à foto da variação exata do anúncio (cor, corte, detalhes, quantidade)
+## Produto (qualquer diferença do anúncio = reprovado)
+- [ ] Peça igual à foto da variação exata do link: cor e tom, estampa, tecido, espessura, comprimento, corte, decote, alças, botões, costuras e detalhes
+- [ ] Nada adicionado (brilho, renda, bordado, cinto, acessório, logo, cor) e nada tirado (estampa, logo do fabricante, detalhe)
+- [ ] Caimento real do anúncio: nada afinado, alongado ou ajustado além do que a peça faz
+- [ ] Só as cores e a quantidade de peças que existem no anúncio
 - [ ] Peça com a mesma forma, cor e tecido em todos os quadros
-- [ ] Sem logo, marca ou estampa que não está no anúncio
+- [ ] Produto do vídeo é o mesmo do link (nunca versão melhor ou outro modelo)
+- [ ] Sem marca de terceiro sem autorização
+- [ ] Cenário igual ao da referência, sem objeto novo que pareça parte do produto
 - [ ] Peça complementar neutra, não parece outro produto à venda
 
 ## Vídeo
