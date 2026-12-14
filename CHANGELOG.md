@@ -2,6 +2,12 @@
 
 A versão é a data (ano.mês.dia.número).
 
+## 2026.12.14.5
+- Pesquisa de virais em **toda sessão**: produtos e formatos em alta antes de qualquer vídeo, mesmo quando a pessoa já traz o produto.
+- POV mais fundo: 7 tipos de POV que vendem e como filmar com a modelo.
+- Leitura dos números pela primeira etapa que falhou, uma variável por vez e comparação na mesma idade.
+- Truques contra cara de IA e contra bloqueio de palavra nos geradores; frases de risco nas políticas; como escolher um vídeo vencedor pra copiar a estrutura.
+
 ## 2026.12.14.4
 - Passo padrão novo: análise do perfil público da pessoa (melhores e piores vídeos, gancho, capa, ritmo, comentários), só com dados públicos e sem inventar número. Config ganhou `link_do_perfil`.
 - Nova seção de crescimento: teste de 3 ganchos por produto, leitura dos números em 48 horas, variações do vídeo vencedor, calendário de datas comerciais e vídeos respondendo comentários.

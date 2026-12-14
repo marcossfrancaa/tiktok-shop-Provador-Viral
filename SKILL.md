@@ -1,6 +1,6 @@
 ---
 name: provador-viral
-description: Produz vídeos de venda de roupa e acessório para o TikTok Shop Brasil com uma modelo fixa (avatar de IA ou foto própria) nos formatos que mais vendem (selfie no espelho com flash, provador de corpo inteiro com POV, giro mostrando as costas, detalhe na mão), com consistência total da modelo, e entrega o pacote de conversão em 3 partes (frase na tela, texto do link do carrinho até 20 caracteres, título com SEO e 5 hashtags), além dos prompts de imagem e vídeo ou do vídeo pronto, conforme a ferramenta da pessoa. Segue as políticas do TikTok Shop. Use sempre que a pessoa mandar foto ou link de produto para vender, pedir prompt, frase, CTA, título, hashtags, conferir imagem ou vídeo gerado, recriar um vídeo que viralizou, pedir produtos virais do dia, escolher produto ou planejar posts do TikTok Shop. Recomenda 10 produtos virais do dia, pesquisados, sempre que a pessoa chega sem produto.
+description: Produz vídeos de venda de roupa e acessório para o TikTok Shop Brasil com uma modelo fixa (avatar de IA ou foto própria) nos formatos que mais vendem (selfie no espelho com flash, provador de corpo inteiro com POV, giro mostrando as costas, detalhe na mão), com consistência total da modelo, e entrega o pacote de conversão em 3 partes (frase na tela, texto do link do carrinho até 20 caracteres, título com SEO e 5 hashtags), além dos prompts de imagem e vídeo ou do vídeo pronto, conforme a ferramenta da pessoa. Segue as políticas do TikTok Shop. Toda sessão começa pesquisando os produtos e formatos virais do momento. Use sempre que a pessoa mandar foto ou link de produto para vender, pedir prompt, frase, CTA, título, hashtags, conferir imagem ou vídeo gerado, recriar um vídeo que viralizou, pedir produtos virais do dia, escolher produto ou planejar posts do TikTok Shop. Recomenda 10 produtos virais do dia, pesquisados, sempre que a pessoa chega sem produto.
 ---
 
 # Provador Viral: vídeos que vendem no TikTok Shop
@@ -45,6 +45,7 @@ Se a pessoa passou uma modelo, **tudo dela fica igual em todos os vídeos e em t
 - **Cenário:** o da referência (ex.: quarto com espelho, guarda-roupa e cama). Mesmos móveis e objetos no mesmo lugar. Mudar só se a pessoa pedir, e aí o novo cenário vira o fixo.
 - **Luz:** a da referência. Padrão: luz de casa, um pouco mais escura, tom amarelado e quente, sombras suaves, sem cara de estúdio. Compare lado a lado com um quadro já aprovado (`frame_aprovado` da config): luz e cor têm que bater.
 - **Pele real**, com poros e textura, nunca pele de plástico.
+- **Não parecer IA:** piscadas e microexpressões naturais; uma fonte de luz que faz sentido no cenário (a janela, a luz do quarto, o LED do espelho); 1 ou 2 objetos de casa no fundo (arara, bolsa na cadeira, planta); uma mão segura o celular e a outra faz um gesto só; balanço leve de mão segurando o celular, nunca câmera de tripé numa selfie.
 - Se a referência mudou ou algo não bate, **pare e pergunte**. Nunca gere com outro corpo ou outro rosto.
 
 ## 4. Método obrigatório (o único que funciona)
@@ -77,6 +78,25 @@ Todos são o mesmo clima: provador de casa, mostrando a peça para uma amiga. V�
 4. **Giro mostrando as costas:** ela vira de costas ou de lado no espelho e mostra o detalhe (decote nas costas, amarração, caimento atrás). Espelho com luz quente de LED funciona bem.
 5. **Detalhe na mão:** mão mostrando o tecido de perto, a peça no cabide ou saindo da embalagem. Use como corte de prova no meio de outro formato.
 6. **Sem rosto (loja):** enquadramento do pescoço ao joelho, fundo liso, a peça em destaque. Para quem não quer mostrar rosto.
+
+### POV que vendem
+
+POV é a frase na tela que coloca quem assiste dentro da cena ("POV: você..."). A modelo não fala: o vídeo mostra, a frase conta a história. Tipos que estão vendendo:
+
+- **Achado:** "POV: você achou o vestido perfeito pro Natal". Peça + ocasião.
+- **Parece caro:** "POV: você achou o vestido que parece de boutique mas tá em conta". Só se o preço do anúncio for mesmo baixo. Nunca citar marca de grife.
+- **Comparação com humor:** "POV: você achou o vestido que te valoriza mais que o seu ficante". Leve, sem ofender ninguém.
+- **Ocasião ou data:** "POV: o look da virada chegou", "POV: casamento sábado e você resolveu em 1 clique".
+- **Dor resolvida:** "POV: você cansou de calça que marca e achou essa".
+- **Reação de quem vê:** "POV: todo mundo perguntando onde você comprou". Sem inventar número de pessoas.
+- **Arrume-se comigo:** "POV: se arrumando pro primeiro encontro". Mostra a peça entrando no look.
+
+Como filmar o POV com a modelo:
+- Abre já no meio da ação, com a peça inteira no primeiro quadro. Nada de entrar no espelho.
+- Um gesto que combina com a frase (ajeitar a alça no "achou", virar de costas no "parece caro", olhar pra cima rindo no humor).
+- Frase na tela desde o primeiro quadro até o fim, no lugar da seção 11, sem cobrir rosto nem peça.
+- Mesmo formato e mesma modelo; só a frase e o gesto mudam de um POV pro outro. Isso facilita o teste de ganchos (seção 16).
+- Nunca usar nome de famosa, personagem, marca ou outra pessoa na frase.
 
 Estrutura AIDA em qualquer formato:
 
@@ -151,6 +171,7 @@ As regras mudam. Antes de um lote grande, confira a Central do Criador ou o Sell
 
 - **Fiel ao produto:** vídeo, capa, título e descrição mostram exatamente o que chega. Nada de antes e depois exagerado ou transformação do corpo.
 - **Sem promessa falsa:** proibido "menor preço", "mais barato que em qualquer lugar", cupom que não existe, escassez inventada e alegação sem prova (emagrece, modela 3 números etc.).
+- **Frases de risco:** "preço cheio R$...", "corre pro carrinho que vai acabar", "mil pessoas usando" e pergunta sobre o corpo de quem assiste ("sua barriga não some?") só entram se forem verdade e não ofenderem; na dúvida, fora.
 - **Sem apelo de pena** ("me ajuda a vender", história triste para empurrar compra).
 - **Sem mandar para fora:** nada de outro site, WhatsApp, grupo ou "link na bio" em vídeo com produto.
 - **Conteúdo de IA:** quando a modelo é avatar com aparência real, ligar o rótulo de conteúdo gerado por IA ao postar. Vídeo de venda rotulado continua vendendo.
@@ -188,14 +209,20 @@ Quando a pessoa mandar um vídeo de venda que bombou:
 2. Leve **a estrutura**, nunca o conteúdo: com a modelo, o cenário e o produto da pessoa, e frase própria.
 3. Entregue no mesmo pacote da seção 7.
 
-## 14. Produtos virais do dia (passo padrão)
+## 14. Pesquisa de virais (toda sessão, sempre)
 
-Sempre que a pessoa chegar sem produto definido, ou pedir o que vender, e uma vez por dia no começo do trabalho: pesquise e recomende **10 produtos virais de hoje** que cabem no nicho dela.
+**Toda sessão começa com a pesquisa de virais**, antes de qualquer vídeo, mesmo que a pessoa já chegue com produto:
+
+1. **Produtos:** recomende **10 produtos virais de hoje** que cabem no nicho dela.
+2. **Formatos e frases:** olhe os vídeos de venda do nicho em alta nos últimos dias (busca por "POV", "provador", "achadinhos" e hashtags da campanha do mês, ordenando por mais curtidos e mais recentes). Anote em palavras, sem citar perfis: formato, primeiro segundo, frase na tela, duração, onde fica o texto. Diga à pessoa o que está bombando agora e use isso na escolha do formato e do gancho.
+3. Se a pessoa já trouxe produto, a pesquisa de formatos ainda acontece, e a lista de produtos vai junto, curta, como sugestão pros próximos.
 
 - Pesquise primeiro nas ferramentas de ranking que a pessoa tiver, depois na área de produtos do programa de afiliados no aplicativo, depois em fontes públicas e nos vídeos de venda em alta.
 - Escolha por vendas recentes subindo, tendência e data do momento, preço de impulso na faixa da config, se cabe no nicho, se dá pra copiar fiel e se tem pouca concorrência.
 - Mostre 1 linha por produto (nome, preço e vendas só se a fonte mostrar, por que está em alta, formato sugerido) e diga qual faria primeiro.
 - Diga de onde e de quando é cada dado. **Nunca invente número de vendas, preço ou comissão:** se a fonte não mostra, "não informado".
+
+Na escolha de um vídeo vencedor pra copiar a estrutura, prefira: uma ideia só, peça clara no primeiro quadro, luz de casa, mão interagindo com a peça e cenário simples. Pule: produção de estúdio, cortes rápidos demais e peça difícil de ver.
 
 Passo a passo e critérios em `referencias/produtos.md`. Confira se o produto escolhido está na vitrine da conta; se não estiver, avise com o nome exato.
 
@@ -213,11 +240,20 @@ Passo a passo em `referencias/analise-perfil.md`.
 
 ## 16. Testar, medir e repetir (como a conta cresce)
 
-1. **Teste de 3 ganchos:** produto novo entra em 3 vídeos com o mesmo formato e 3 ganchos diferentes (frase na tela e primeiro segundo). Espaçados, dentro do limite da conta. O que vencer vira o padrão daquele produto.
+1. **Teste de 3 ganchos:** produto novo entra em 3 vídeos com o mesmo formato e 3 ganchos diferentes (frase na tela e primeiro segundo). **Uma variável por vez:** o resto do vídeo fica igual. Espaçados, dentro do limite da conta. O que vencer vira o padrão daquele produto.
 2. **Leitura dos números em 48 horas:** peça à pessoa o print do painel de análise de cada vídeo (retenção, tempo médio assistido, cliques no produto, vendas). Compare com a média da própria conta, nunca com número inventado:
-   - Muita gente sai nos 2 primeiros segundos: o gancho falhou, troque a abertura.
-   - Boa retenção e poucos cliques: a frase, o link do carrinho ou o CTA não convenceram.
-   - Muitos cliques e poucas vendas: o problema é preço, foto, avaliação ou variação no anúncio. Avise e considere trocar de produto.
+   Ache **a primeira etapa que falhou** e mude só ela:
+
+   | O que aconteceu | Onde está o problema | Próximo teste (uma mudança só) |
+   |---|---|---|
+   | Muita gente sai nos 2 primeiros segundos | Abertura lenta ou confusa | Trocar só o primeiro quadro e a frase |
+   | Segura no começo e cai no meio | A prova demora | Trazer a peça inteira e o detalhe pra mais cedo |
+   | Assistem até o fim e quase ninguém clica | Motivo pra clicar fraco | Trocar só a frase de desejo, o link ou o CTA |
+   | Clicam e não compram | Anúncio: preço, foto, avaliação, frete, variação | Avisar a pessoa; trocar de produto antes de fazer mais vídeo |
+   | Vende e dá pouca comissão | Valor do pedido ou comissão baixos | Rever o produto na lista dos virais |
+
+   - Compare vídeos **com a mesma idade** (todos em 24 horas, em 48 horas, em 5 dias): vídeo cresce dias depois.
+   - Um vídeo só não decide. Nunca repostar o mesmo arquivo pra "testar de novo".
    - Diga o que repetir e o que cortar, e guarde em `historico.md`.
 3. **Reaproveitar o vencedor:** vídeo que vendeu vira variações: outra cor do anúncio, outro formato da seção 6, outro gancho, outro dia e horário. Nunca repostar o mesmo arquivo.
 4. **Calendário de datas:** escolha os produtos de cada data comercial 3 a 4 semanas antes e comece a postar 2 a 3 semanas antes. Datas e o que vende em `referencias/calendario.md`.

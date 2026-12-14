@@ -12,8 +12,8 @@ E o pacote de conversão em 3 partes:
 2. **Texto do link do carrinho:** até 20 caracteres, sem o nome da roupa.
 3. **Título com SEO + 5 hashtags** pra colar na descrição.
 
-## Produtos virais do dia
-Sempre que você chega sem produto, a skill pesquisa e recomenda 10 produtos virais de hoje que cabem no seu nicho, com a fonte de cada dado e sem número inventado.
+## Pesquisa de virais em toda sessão
+Toda sessão começa pesquisando o que está bombando: 10 produtos virais de hoje que cabem no seu nicho e os formatos e frases POV que estão vendendo, com a fonte de cada dado e sem número inventado.
 
 ## Análise do seu perfil
 A skill pede o link público do seu perfil, analisa os vídeos que você já postou (o que performou, ganchos, capas, ritmo, comentários) e diz o que repetir e o que melhorar nos próximos. Só com dados públicos.
@@ -22,7 +22,7 @@ A skill pede o link público do seu perfil, analisa os vídeos que você já pos
 Teste de 3 ganchos por produto, leitura dos números em 48 horas, variações do vídeo que vendeu, calendário de datas comerciais e vídeos respondendo comentários.
 
 ## Formatos
-Selfie no espelho com flash, provador de corpo inteiro (POV), troca de cor, giro mostrando as costas, detalhe na mão e sem rosto.
+Selfie no espelho com flash, provador de corpo inteiro (POV), troca de cor, giro mostrando as costas, detalhe na mão e sem rosto. Sete tipos de POV que vendem, com o jeito de filmar cada um.
 
 ## O que vem dentro
 

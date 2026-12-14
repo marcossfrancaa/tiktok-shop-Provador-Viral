@@ -41,6 +41,16 @@ Animate this exact photo. Same woman, same body, same face, same makeup, same ou
 
 Todo prompt de vídeo repete, com as palavras do anúncio, a forma, a cor e o tecido da peça e diz que ela não muda em nenhum quadro. Se o gerador mudar a peça no meio, refaça com essa frase mais no começo do prompt.
 
+## Truques que evitam cara de IA e bloqueio
+
+- Alguns geradores bloqueiam a palavra "identical". Se bloquear, troque por "consistent with the reference" ou "matching the reference".
+- Peça de cor forte: acrescente "locked white balance, no color cast on her skin".
+- Selfie: "subtle handheld sway consistent with a selfie grip". Nunca "static tripod" com o braço segurando o celular.
+- Uma fonte de luz que faz sentido no cenário, dita onde fica ("warm lamp light from the left").
+- 1 ou 2 objetos de casa no fundo, sem bagunça.
+- Nunca pedir texto, legenda ou logo na geração: "no on-screen text, no captions, no watermark". O texto entra na edição ou no aplicativo.
+- Gere uma vez e examine com a lista de conferência antes de gastar crédito refazendo.
+
 ## Quando o gerador tem limite de caracteres
 
 Corte primeiro os adjetivos de luz e de clima. Nunca corte: identidade fixa (rosto, maquiagem, cabelo, corpo), trava do produto, peça sem logo, celular na mesma mão, flash forte no formato 1, mão longe da barriga e o CTA apontando para baixo e para a esquerda.
