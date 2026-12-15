@@ -219,6 +219,7 @@ Fechamento (texto normal, fora de bloco): 1 linha com o formato, o gatilho de ca
 
 ### Parte 1: frase na tela
 
+- **Modelada dos virais:** antes de escrever, pegue a frase na tela e o título dos vídeos de venda que bombaram no subnicho (seção 14, só de conta parecida). Anote a **emoção** e o **molde** de cada um (ex.: "o vestido que todo mundo me pergunta", "cansei de calça que marca") e escreva a nossa com o mesmo sentido e gatilho, sobre a nossa peça, com palavras nossas. **Nunca cópia:** nem a frase dela com uma palavra trocada, nem 4 palavras seguidas iguais (fora o nome da peça que as pessoas buscam). Frase copiada parece vídeo repetido e vai pior. O molde nunca autoriza preço, desconto, escassez ou promessa que não está no anúncio. Vale o mesmo pro título da Parte 3.
 - Curta: até umas 8 palavras, em 1 ou 2 linhas. Coloquial, como amiga falando.
 - Funil: gancho que para o dedo, desejo e um empurrão para o carrinho.
 - Gatilhos (a pessoa escolhe; se não escolher, varie): **curiosidade** ("o vestido que todo mundo me pergunta"), **POV** ("POV: você achou o look da virada"), **data ou ocasião** (Natal, Ano Novo, casamento, praia, trabalho), **dor resolvida** ("cansei de calça que marca"), **prova** ("olha o caimento atrás"), **preço**, **desconto**, **escassez**.

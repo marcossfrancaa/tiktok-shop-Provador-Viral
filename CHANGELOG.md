@@ -2,6 +2,9 @@
 
 A versão é a data (ano.mês.dia.número).
 
+## 2026.12.15.2
+- **Frase na tela e título modelados dos virais:** antes de escrever, pegar a frase na tela e o título dos vídeos de venda que bombaram no subnicho (só de conta parecida), anotar a emoção e o molde e escrever os nossos com o mesmo sentido e gatilho, com palavras nossas. Nunca cópia (nem 4 palavras seguidas iguais, fora o nome da peça). O molde nunca autoriza preço, desconto, escassez ou promessa fora do anúncio. Na seção 7, Parte 1.
+
 ## 2026.12.15.1
 - **Subnicho da conta validado:** na primeira sessão, escolher um subnicho dentro do nicho da config e só seguir se tiver pelo menos 3 vídeos de venda dele nos últimos 3 meses, de contas diferentes sem influenciadora famosa, e produtos subindo no ranking. Os produtos do dia saem de dentro dele (seção 14 e `produtos.md`).
 - **Vencedor só de conta parecida:** vídeo de influenciadora famosa vende pela fama dela e não serve de prova nem de modelo; prefira conta pequena que passou muito do número de seguidoras.
