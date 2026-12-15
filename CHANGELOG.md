@@ -2,6 +2,12 @@
 
 A versão é a data (ano.mês.dia.número).
 
+## 2026.12.15.1
+- **Subnicho da conta validado:** na primeira sessão, escolher um subnicho dentro do nicho da config e só seguir se tiver pelo menos 3 vídeos de venda dele nos últimos 3 meses, de contas diferentes sem influenciadora famosa, e produtos subindo no ranking. Os produtos do dia saem de dentro dele (seção 14 e `produtos.md`).
+- **Vencedor só de conta parecida:** vídeo de influenciadora famosa vende pela fama dela e não serve de prova nem de modelo; prefira conta pequena que passou muito do número de seguidoras.
+- **Transcrição do vencedor:** ao recriar um viral (seção 13), usar a transcrição ou a legenda automática pra marcar em que segundo entra cada batida; copiar o ritmo, nunca as falas.
+- **Meta de 30 vídeos e seguir a onda:** não trocar de subnicho antes de uns 30 vídeos; quando um vídeo pega, os próximos 3 a 5 no mesmo produto ou subtema, dentro do `limite_videos` (seção 16).
+
 ## 2026.12.14.10
 - **CTA em movimento:** não é apontar parado. A mão livre desce num movimento claro, do peito até abaixo do quadril, rumo ao canto de baixo à esquerda da tela, chamando pro card do carrinho. Mão parada apontando = reprovado. Trecho fixo dos prompts de vídeo atualizado.
 - **Logo:** só se está na foto do anúncio, copiado da foto (nunca descrito com texto), igual em tamanho, lugar e cor. Logo deformado ou inventado = reprovado; lado da peça sem logo só se o anúncio também mostra esse lado.

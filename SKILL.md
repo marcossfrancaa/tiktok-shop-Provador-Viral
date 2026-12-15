@@ -298,7 +298,7 @@ As regras mudam. Antes de um lote grande, confira a Central do Criador ou o Sell
 
 Quando a pessoa mandar um vídeo de venda que bombou:
 
-1. Quebre em batidas: gancho, mostra, detalhe ou prova, desejo, chamada. Anote o tempo de cada uma, o enquadramento, o movimento e onde fica o texto.
+1. Quebre em batidas: gancho, mostra, detalhe ou prova, desejo, chamada. Use a transcrição ou a legenda automática do vídeo, quando tiver (vidIQ, ou a transcrição da própria plataforma), pra marcar em que segundo entra cada batida e o que é falado em cada uma: isso é o **ritmo** a copiar, nunca as falas. Anote o tempo de cada uma, o enquadramento, o movimento e onde fica o texto.
 2. Leve **a estrutura**, nunca o conteúdo: com a modelo, o cenário e o produto da pessoa, e frase própria.
 3. Entregue no mesmo pacote da seção 7.
 
@@ -314,6 +314,10 @@ Quando a pessoa mandar um vídeo de venda que bombou:
 - Escolha por vendas recentes subindo, tendência e data do momento, preço de impulso na faixa da config, se cabe no nicho, se dá pra copiar fiel e se tem pouca concorrência.
 - Mostre 1 linha por produto (nome, preço e vendas só se a fonte mostrar, por que está em alta, formato sugerido) e diga qual faria primeiro.
 - Diga de onde e de quando é cada dado. **Nunca invente número de vendas, preço ou comissão:** se a fonte não mostra, "não informado".
+
+**Subnicho da conta:** conta que vende de tudo demora mais pra o algoritmo achar a compradora certa. Na primeira sessão (ou quando a pessoa quiser mudar), escolha com ela um **subnicho** dentro do nicho da config (ex.: "moda feminina" é largo; "calça e pantalona que alonga" ou "conjuntos de verão" é subnicho) e valide: só segue se tiver, nos últimos 3 meses, pelo menos 3 vídeos de venda do subnicho com muitas views e salvamentos, de contas diferentes **sem influenciadora famosa**, e produtos dele subindo no ranking. Mostre a prova em poucas linhas e guarde o subnicho na config; os produtos do dia saem de dentro dele.
+
+**Vencedor só de conta parecida:** vídeo de influenciadora famosa vende pela fama dela, não pelo formato nem pela peça; não serve de prova nem de modelo. Prefira contas pequenas cujo vídeo passou muito do número de seguidoras.
 
 Na escolha de um vídeo vencedor pra copiar a estrutura, prefira: uma ideia só, peça clara no primeiro quadro, luz de casa, mão interagindo com a peça e cenário simples. Pule: produção de estúdio, cortes rápidos demais e peça difícil de ver.
 
@@ -348,9 +352,10 @@ Passo a passo em `referencias/analise-perfil.md`.
    - Compare vídeos **com a mesma idade** (todos em 24 horas, em 48 horas, em 5 dias): vídeo cresce dias depois.
    - Um vídeo só não decide. Nunca repostar o mesmo arquivo pra "testar de novo".
    - Diga o que repetir e o que cortar, e guarde em `historico.md`.
-3. **Reaproveitar o vencedor:** vídeo que vendeu vira variações: outra cor do anúncio, outro formato da seção 6, outro gancho, outro dia e horário. Nunca repostar o mesmo arquivo.
-4. **Calendário de datas:** escolha os produtos de cada data comercial 3 a 4 semanas antes e comece a postar 2 a 3 semanas antes. Datas e o que vende em `referencias/calendario.md`.
-5. **Vídeo respondendo comentário:** dúvida que se repete ("veste bem?", "fica curto em quem é alta?", "a cor é essa mesmo?") vira vídeo novo respondendo o comentário pelo recurso de resposta em vídeo do aplicativo, mostrando a resposta no corpo da modelo. Escreva a resposta sem inventar medida ou tamanho que não está no anúncio.
+3. **Reaproveitar o vencedor, logo:** quando um vídeo pega, os próximos 3 a 5 ficam no mesmo produto ou subtema, enquanto ele ainda sobe (um vídeo que pega costuma puxar os anteriores do perfil junto), sempre dentro do `limite_videos`. Vídeo que vendeu vira variações: outra cor do anúncio, outro formato da seção 6, outro gancho, outro dia e horário. Nunca repostar o mesmo arquivo.
+4. **Meta de 30 vídeos no subnicho antes de julgar a conta.** No começo é normal ter pouca view; não troque de subnicho antes de uns 30 vídeos (no ritmo do `limite_videos`). Até lá, julgue cada vídeo pela tabela acima, não pelo total de views. Diga isso à pessoa, sem prometer prazo nem valor de venda.
+5. **Calendário de datas:** escolha os produtos de cada data comercial 3 a 4 semanas antes e comece a postar 2 a 3 semanas antes. Datas e o que vende em `referencias/calendario.md`.
+6. **Vídeo respondendo comentário:** dúvida que se repete ("veste bem?", "fica curto em quem é alta?", "a cor é essa mesmo?") vira vídeo novo respondendo o comentário pelo recurso de resposta em vídeo do aplicativo, mostrando a resposta no corpo da modelo. Escreva a resposta sem inventar medida ou tamanho que não está no anúncio.
 
 ## 17. Quando achar um erro na skill
 

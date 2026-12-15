@@ -14,7 +14,7 @@ Sempre diga de onde veio cada dado e de quando ele é. Número de vendas, preço
 - **Vendas recentes:** vendas dos últimos 7 dias contra os 30 dias. Subindo vale mais do que alto e parado.
 - **Tendência:** aparece em vídeos novos em alta, tem data ou estação ajudando (Natal, Ano Novo, verão, volta às aulas, Dia das Mães).
 - **Preço de impulso:** na faixa da config (`faixa_de_preco_alvo`). Produto barato decide mais rápido.
-- **Cabe no nicho:** é do nicho da config e dá pra mostrar com a modelo nos formatos da skill.
+- **Cabe no nicho:** é do subnicho da conta (ou do nicho da config, se ainda não tiver subnicho) e dá pra mostrar com a modelo nos formatos da skill.
 - **Dá pra copiar fiel:** o anúncio tem foto clara da variação que vai vender.
 - **Concorrência:** poucos criadores postando o mesmo produto ainda é melhor.
 - **Avaliação e comissão:** boa avaliação real no anúncio; comissão (afiliada) ou margem (seller) que compensa.
